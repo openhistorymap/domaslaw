@@ -1,6 +1,5 @@
 {
   "title": "Domasław 10/11/12 i Chrzanów 4 — cmentarzysko z epoki brązu (plan schematyczny)",
-  "description": "Schematic plan: features placed on the excavation's own 10 m grid (ar), anchored near the villages, north-up. Relative positions within each block follow the catalogue; absolute position, orientation and the arrangement of the Chrzanów sections are not surveyed. Source: Zarzycka-Anioła et al. 2022, DOI 10.23858/Wr/k/009, CC BY-SA 3.0 PL.",
   "type": "2d",
   "center": [
     51.0043,
@@ -15,8 +14,16 @@
     16.9475,
     51.009
   ],
-  "background": "osm",
+  "background": "none",
   "backgrounds": [
+    {
+      "id": "none",
+      "title": "Brak (schemat)",
+      "type": "background-color",
+      "conf": {
+        "color": "#f4f1ea"
+      }
+    },
     {
       "id": "osm",
       "title": "OpenStreetMap",
@@ -24,14 +31,6 @@
       "conf": {
         "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
         "attribution": "© OpenStreetMap contributors"
-      }
-    },
-    {
-      "id": "none",
-      "title": "Brak (schemat)",
-      "type": "background-color",
-      "conf": {
-        "color": "#f4f1ea"
       }
     }
   ],
@@ -59,37 +58,6 @@
     }
   ],
   "layers": [
-    {
-      "name": "Siatka arowa (schemat)",
-      "type": "features",
-      "datasource": "siatka",
-      "style": {
-        "style": "mapbox",
-        "mode": "polygon",
-        "options": {
-          "color": "#8e948f",
-          "weight": 1,
-          "fillColor": "#e9e4d8",
-          "fillOpacity": 0.5
-        },
-        "maplibre": [
-          {
-            "type": "fill",
-            "paint": {
-              "fill-color": "#e9e4d8",
-              "fill-opacity": 0.55
-            }
-          },
-          {
-            "type": "line",
-            "paint": {
-              "line-color": "#8e948f",
-              "line-width": 0.6
-            }
-          }
-        ]
-      }
-    },
     {
       "name": "Obiekty",
       "type": "features",
@@ -187,6 +155,37 @@
           "opacity": 1,
           "fillOpacity": 1
         }
+      }
+    },
+    {
+      "name": "Siatka arowa (schemat)",
+      "type": "features",
+      "datasource": "siatka",
+      "style": {
+        "style": "mapbox",
+        "mode": "polygon",
+        "options": {
+          "color": "#8e948f",
+          "weight": 1,
+          "fillColor": "#e9e4d8",
+          "fillOpacity": 0.5
+        },
+        "maplibre": [
+          {
+            "type": "fill",
+            "paint": {
+              "fill-color": "#e9e4d8",
+              "fill-opacity": 0.55
+            }
+          },
+          {
+            "type": "line",
+            "paint": {
+              "line-color": "#8e948f",
+              "line-width": 0.6
+            }
+          }
+        ]
       }
     }
   ]
