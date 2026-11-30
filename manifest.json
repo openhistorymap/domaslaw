@@ -33,6 +33,6 @@
   "geocontext": {
     "descriptor": "gcx.json",
     "story": "story.json",
-    "map": "https://www.openhistorymap.org/geocontext-front/openhistorymap/domaslaw/map"
+    "map": "https://geocontext.info/geocontext-front/openhistorymap/domaslaw/map"
   }
 }

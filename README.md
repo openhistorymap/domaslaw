@@ -4,7 +4,7 @@ The Lusatian Urnfield cemetery at **Domasław 10/11/12** and **Chrzanów 4** (gm
 in use from ca. 1300/1250 to 400 BC and excavated in 2006–2008 ahead of the Wrocław Motorway Bypass, republished from
 its source catalogue as a static, open repository:
 
-- an interactive **GeoContext** map: <https://www.openhistorymap.org/geocontext-front/openhistorymap/domaslaw/map>
+- an interactive **GeoContext** map: <https://geocontext.info/geocontext-front/openhistorymap/domaslaw/map>
 - a scroll-driven **Storybook** narration (`story.json`): <https://geocontext.info/geocontext-storybook/openhistorymap/domaslaw/>
 - an **OntoRAG** knowledge-graph dataset over the catalogue text (`manifest.json`, `content/`, `ontology/`), explorable on
   <https://hub.ontorag.org/#/explore/openhistorymap/domaslaw> once extracted.
