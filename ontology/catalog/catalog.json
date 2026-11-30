@@ -1,0 +1,12 @@
+{
+  "ontologies": [
+    {
+      "slug": "ohm",
+      "label": "ohm",
+      "namespace": "https://w3id.org/ohm#",
+      "description": "",
+      "path": "ohm.ttl",
+      "tags": []
+    }
+  ]
+}

@@ -1,1 +1,14 @@
-{}
+{
+  "katalog-domaslaw-chrzanow-184585": {
+    "title": "katalog domaslaw chrzanow",
+    "path": "content/sources/katalog_domaslaw_chrzanow.md",
+    "document_id": "doc_184585723966cfb7",
+    "chunks": 1550
+  },
+  "wstep-introduction-91b0e0": {
+    "title": "wstep introduction",
+    "path": "content/sources/wstep_introduction.md",
+    "document_id": "doc_91b0e0b0ea6ff6dd",
+    "chunks": 1
+  }
+}

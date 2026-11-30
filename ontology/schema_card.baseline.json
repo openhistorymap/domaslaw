@@ -1,0 +1,464 @@
+{
+  "version": "2026-11-30T13:17:54Z",
+  "namespace": "https://www.openhistorymap.org/domaslaw/id/",
+  "classes": [
+    {
+      "name": "AdministrativeBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Battle",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Boundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "BoundaryLabel",
+      "description": "Representative point synthesised at ingest from a Boundary geometry.",
+      "origin": "ohm"
+    },
+    {
+      "name": "BoundaryRelation",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Building",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "City",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "CulturalBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "CulturalEvent",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Culture",
+      "description": "Areal extent of a polity, culture, or sphere of influence.",
+      "origin": "ohm"
+    },
+    {
+      "name": "CultureLabel",
+      "description": "Representative point synthesised at ingest from a Culture polygon.",
+      "origin": "ohm"
+    },
+    {
+      "name": "EconomicEvent",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Event",
+      "description": "Short-lived occurrence on the ephemeral timeline (PostGIS ohm_eph, day grain).",
+      "origin": "ohm"
+    },
+    {
+      "name": "Feature",
+      "description": "Durable spatial entity on the persistent timeline (PostGIS ohm_prod, month grain).",
+      "origin": "ohm"
+    },
+    {
+      "name": "Hamlet",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Industrial",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Landuse",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "LinguisticBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Movement",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "MovementRelation",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "NaturalEvent",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Object",
+      "description": "Root class. Every OHM thing carries identity, time bounds, provenance, and a layer.",
+      "origin": "ohm"
+    },
+    {
+      "name": "PartOfRelation",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Period",
+      "description": "Named historical period (PeriodO-bound, spatially scoped).",
+      "origin": "ohm"
+    },
+    {
+      "name": "Place",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "PoliticalBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "PoliticalEvent",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Relation",
+      "description": "Typed grouping of features by role. A relation is itself a time-bounded object.",
+      "origin": "ohm"
+    },
+    {
+      "name": "RelationMember",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Site",
+      "description": "Archaeological / historical site, not necessarily a settlement.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Succession",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Timeline",
+      "description": "First-class alt-history fork. Timelines form a tree via ohm:parentTimeline.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Town",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Transportation",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Village",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Water",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Waterway",
+      "description": "",
+      "origin": "ohm"
+    }
+  ],
+  "datatype_properties": [
+    {
+      "name": "adminLevel",
+      "domain": "Feature",
+      "range": "integer",
+      "description": "OSM-style hierarchical depth, 1 (highest) to 12 (lowest).",
+      "origin": "ohm"
+    },
+    {
+      "name": "layer",
+      "domain": "Feature",
+      "range": "string",
+      "description": "Partition key into the PostGIS ohm_prod schema.",
+      "origin": "ohm"
+    },
+    {
+      "name": "author",
+      "domain": "Object",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFrom",
+      "domain": "Object",
+      "range": "datetime",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromDay",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromHour",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromMinute",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromMonth",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromSecond",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromYear",
+      "domain": "Object",
+      "range": "number",
+      "description": "Inclusive lower bound. Real-valued year; integer part = proleptic Gregorian year (negative = BCE).",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateTo",
+      "domain": "Object",
+      "range": "datetime",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToDay",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToHour",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToMinute",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToMonth",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToSecond",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToYear",
+      "domain": "Object",
+      "range": "number",
+      "description": "Exclusive upper bound. May be omitted to mean 'still extant'.",
+      "origin": "ohm"
+    },
+    {
+      "name": "name",
+      "domain": "Object",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "note",
+      "domain": "Object",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "reliability",
+      "domain": "Object",
+      "range": "any",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "source",
+      "domain": "Object",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "sourceRef",
+      "domain": "Object",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "sourceType",
+      "domain": "Object",
+      "range": "any",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "role",
+      "domain": "RelationMember",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "divergencePoint",
+      "domain": "Timeline",
+      "range": "number",
+      "description": "Year (in ohm:dateFromYear units) at which the timeline diverges from its parent.",
+      "origin": "ohm"
+    },
+    {
+      "name": "timelineMode",
+      "domain": "Timeline",
+      "range": "any",
+      "description": "",
+      "origin": "ohm"
+    }
+  ],
+  "object_properties": [
+    {
+      "name": "adminCentre",
+      "domain": "BoundaryRelation",
+      "range": "Place",
+      "description": "The single place that anchors a boundary relation.",
+      "origin": "ohm"
+    },
+    {
+      "name": "innerBoundary",
+      "domain": "BoundaryRelation",
+      "range": "PoliticalBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasGeometry",
+      "domain": "Feature",
+      "range": "Geometry",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "gazetteerLink",
+      "domain": "Object",
+      "range": "Thing",
+      "description": "External gazetteer reference (Geonames, Pleiades, etc.).",
+      "origin": "ohm"
+    },
+    {
+      "name": "partOf",
+      "domain": "Object",
+      "range": "Object",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "timeline",
+      "domain": "Object",
+      "range": "Timeline",
+      "description": "Timeline this feature/event is recorded on.",
+      "origin": "ohm"
+    },
+    {
+      "name": "wikidata",
+      "domain": "Object",
+      "range": "Thing",
+      "description": "Canonical Wikidata cross-reference. De-facto identity key when present.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasMember",
+      "domain": "Relation",
+      "range": "RelationMember",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "memberOf",
+      "domain": "RelationMember",
+      "range": "Object",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "predecessor",
+      "domain": "Succession",
+      "range": "Object",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "successor",
+      "domain": "Succession",
+      "range": "Object",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "parentTimeline",
+      "domain": "Timeline",
+      "range": "Timeline",
+      "description": "",
+      "origin": "ohm"
+    }
+  ],
+  "events": [],
+  "aliases": [],
+  "warnings": []
+}

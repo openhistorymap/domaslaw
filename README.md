@@ -7,7 +7,7 @@ its source catalogue as a static, open repository:
 - an interactive **GeoContext** map: <https://geocontext.info/geocontext-front/openhistorymap/domaslaw/map>
 - a scroll-driven **Storybook** narration (`story.json`): <https://geocontext.info/geocontext-storybook/openhistorymap/domaslaw/>
 - an **OntoRAG** knowledge-graph dataset over the catalogue text (`manifest.json`, `content/`, `ontology/`), explorable on
-  <https://hub.ontorag.org/#/explore/openhistorymap/domaslaw> once extracted.
+  <https://hub.ontorag.org/#/explore/openhistorymap/domaslaw>.
 
 ## Source and licence
 
@@ -43,6 +43,25 @@ ten, each section drawn as its own block. Blocks are anchored near the two villa
 a block follow the catalogue; absolute position, orientation and the arrangement of blocks are **not surveyed**, and
 quarters are not used. Every feature carries `schematic: true`. When the authors publish the general plan, only
 `scripts/build_geo.py` needs to change.
+
+## The knowledge graph (OntoRAG)
+
+`ontology/world.ttl` is a first, **unreviewed** extraction over all 1,551 chunks of the catalogue (one chunk per entry,
+plus the introduction): 20,960 entities, among them 5,833 vessels, 667 graves and 509 urns, each fact linked to the
+catalogue passage it was read from. The model was `google/gemini-2.5-flash-lite` via OpenRouter, run on 30 November 2026.
+
+- The schema was induced from the text and aligned to the [Open History Map ontology](https://w3id.org/ohm)
+  (`ontology/alignment.json`). The proposed card was reduced to the OHM terms plus terms proposed independently in at
+  least 10 chunks (`schema_card.proposed.json`; the full proposal is `schema_card.proposed.full.json`). **No person has
+  approved it yet**: there is no `ontology/schema_card.json`.
+- Expect duplicates a review would merge: the same kind of feature appears as `Grave`, `BurialPit` or
+  `ArchaeologicalFeature`, and chronology is split across period, phase and culture classes.
+- 29 chunks produced no schema proposal (`ontology/skipped_chunks.json`); every chunk has instances.
+- The per-chunk model output is kept in `ontology/instances.raw.jsonl` and `ontology/proposals.raw.jsonl`, so the graph
+  can be rebuilt after a card review without paying for the chunks again.
+
+The graph adds nothing the catalogue does not say: it is the catalogue, made queryable. For citation and interpretation,
+go back to the printed entry it points to.
 
 ## Rebuilding
 

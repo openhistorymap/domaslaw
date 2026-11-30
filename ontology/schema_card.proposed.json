@@ -1,0 +1,3087 @@
+{
+  "version": "2026-11-30T14:01:14Z",
+  "namespace": "https://www.openhistorymap.org/domaslaw/id/",
+  "classes": [
+    {
+      "name": "AdministrativeBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "ArchaeologicalCulture",
+      "description": "A set of material cultural artifacts that allow archaeologists to identify and define a particular prehistoric or historic period and its…",
+      "origin": "ohm"
+    },
+    {
+      "name": "ArchaeologicalFeature",
+      "description": "A distinct, durable spatial entity identified through archaeological investigation, often with specific characteristics related to human…",
+      "origin": "ohm"
+    },
+    {
+      "name": "ArchaeologicalFind",
+      "description": "An object or feature discovered during an archaeological excavation.",
+      "origin": "ohm"
+    },
+    {
+      "name": "ArchaeologicalLayer",
+      "description": "A distinct stratum or layer of soil or material found at an archaeological site, representing a specific period or event.",
+      "origin": "induced"
+    },
+    {
+      "name": "ArchaeologicalObject",
+      "description": "A discrete artifact or feature found at an archaeological site.",
+      "origin": "ohm"
+    },
+    {
+      "name": "ArchaeologicalPeriod",
+      "description": "A defined span of time in archaeological history, often characterized by specific cultural or technological developments.",
+      "origin": "ohm"
+    },
+    {
+      "name": "ArchaeologicalPhase",
+      "description": "A subdivision of an archaeological period, characterized by specific developments or changes in material culture.",
+      "origin": "ohm"
+    },
+    {
+      "name": "ArchaeologicalSite",
+      "description": "A location where archaeological evidence of past human life and activities is discovered.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Arrowhead",
+      "description": "The point of an arrow, typically made of stone, metal, or bone.",
+      "origin": "induced"
+    },
+    {
+      "name": "Artifact",
+      "description": "An object made by a human being, typically an item of cultural or historical interest.",
+      "origin": "induced"
+    },
+    {
+      "name": "Battle",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Boundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "BoundaryLabel",
+      "description": "Representative point synthesised at ingest from a Boundary geometry.",
+      "origin": "ohm"
+    },
+    {
+      "name": "BoundaryRelation",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Bowl",
+      "description": "A round, deep dish or basin used for food, liquids, or other items.",
+      "origin": "induced"
+    },
+    {
+      "name": "BronzeArtifact",
+      "description": "An object made of bronze, typically of archaeological significance.",
+      "origin": "induced"
+    },
+    {
+      "name": "BronzeFragment",
+      "description": "A piece of broken or fragmented bronze material.",
+      "origin": "induced"
+    },
+    {
+      "name": "BronzeObject",
+      "description": "An object made of bronze.",
+      "origin": "ohm"
+    },
+    {
+      "name": "BronzePin",
+      "description": "A pin made of bronze, often used as a fastener or ornament.",
+      "origin": "induced"
+    },
+    {
+      "name": "Brooch",
+      "description": "A decorative clasp or pin, typically fastened to a woman's clothing.",
+      "origin": "induced"
+    },
+    {
+      "name": "Building",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Burial",
+      "description": "A burial, typically an archaeological feature containing human remains and associated grave goods.",
+      "origin": "ohm"
+    },
+    {
+      "name": "BurialChamber",
+      "description": "A grave with a chamber, often for multiple burials or as a distinct architectural feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "BurialPit",
+      "description": "A pit dug for the purpose of burial, often containing grave goods and human remains.",
+      "origin": "ohm"
+    },
+    {
+      "name": "BurialUrn",
+      "description": "A container, typically made of pottery, used to hold the ashes of a cremated person.",
+      "origin": "ohm"
+    },
+    {
+      "name": "BurntBoneFragment",
+      "description": "Fragmentary remains of burnt bone, typically found in cremation burials.",
+      "origin": "induced"
+    },
+    {
+      "name": "BurntBones",
+      "description": "Human or animal bones that have been subjected to fire, typically found in cremation burials.",
+      "origin": "induced"
+    },
+    {
+      "name": "BurntHumanRemains",
+      "description": "Human remains that have been burned, typically from cremation.",
+      "origin": "induced"
+    },
+    {
+      "name": "CeramicFragment",
+      "description": "A broken piece of pottery or other fired clay object.",
+      "origin": "induced"
+    },
+    {
+      "name": "Ceramics",
+      "description": "Objects made of clay and hardened by heat, often found in archaeological contexts.",
+      "origin": "ohm"
+    },
+    {
+      "name": "CeramicsFragment",
+      "description": "Broken pieces of pottery.",
+      "origin": "induced"
+    },
+    {
+      "name": "CeramicVessel",
+      "description": "A container made of fired clay, used for various purposes including storage, cooking, and funerary rites.",
+      "origin": "induced"
+    },
+    {
+      "name": "CeramicVesselFragment",
+      "description": "Fragment of a ceramic vessel, often found in archaeological contexts.",
+      "origin": "induced"
+    },
+    {
+      "name": "ChamberGrave",
+      "description": "A type of grave characterized by an internal chamber, often constructed with stone or other materials.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Charcoal",
+      "description": "A dark or black porous combustible solid, consisting of an amorphous form of carbon, obtained as a residue when wood or other organic mat…",
+      "origin": "induced"
+    },
+    {
+      "name": "CharcoalFragment",
+      "description": "Pieces of charcoal, often found in archaeological contexts.",
+      "origin": "induced"
+    },
+    {
+      "name": "CineraryUrn",
+      "description": "A specific type of funerary vessel used to hold cremated remains.",
+      "origin": "ohm"
+    },
+    {
+      "name": "City",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "CrematedRemains",
+      "description": "Burnt human or animal remains, typically found in archaeological contexts.",
+      "origin": "induced"
+    },
+    {
+      "name": "CremationBurial",
+      "description": "A type of burial where the deceased is cremated and their remains are placed in a grave, often in an urn.",
+      "origin": "ohm"
+    },
+    {
+      "name": "CremationGrave",
+      "description": "A type of grave where the deceased was cremated, and the remains (ashes, bones) are interred. This can include graves with urns or without.",
+      "origin": "ohm"
+    },
+    {
+      "name": "CremationRemains",
+      "description": "The ashes and other remnants resulting from the cremation of a body.",
+      "origin": "induced"
+    },
+    {
+      "name": "CulturalBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "CulturalEvent",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "CulturalPeriod",
+      "description": "A distinct phase within a specific culture, often defined by material remains or historical events.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Culture",
+      "description": "Areal extent of a polity, culture, or sphere of influence.",
+      "origin": "ohm"
+    },
+    {
+      "name": "CultureLabel",
+      "description": "Representative point synthesised at ingest from a Culture polygon.",
+      "origin": "ohm"
+    },
+    {
+      "name": "CulturePeriod",
+      "description": "A specific period within the development of a particular culture.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Cup",
+      "description": "A small, open container, often used for drinking or as part of grave goods.",
+      "origin": "induced"
+    },
+    {
+      "name": "EconomicEvent",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Event",
+      "description": "Short-lived occurrence on the ephemeral timeline (PostGIS ohm_eph, day grain).",
+      "origin": "ohm"
+    },
+    {
+      "name": "Feature",
+      "description": "Durable spatial entity on the persistent timeline (PostGIS ohm_prod, month grain).",
+      "origin": "ohm"
+    },
+    {
+      "name": "FuneraryArtifact",
+      "description": "An object found in a grave or burial site, typically associated with funeral rites.",
+      "origin": "induced"
+    },
+    {
+      "name": "FuneraryObject",
+      "description": "An object found within a grave or funerary context, often deposited with the deceased or as part of a ritual.",
+      "origin": "ohm"
+    },
+    {
+      "name": "FuneraryOffering",
+      "description": "An object or substance offered to the deceased or deities in a funerary context.",
+      "origin": "induced"
+    },
+    {
+      "name": "FuneraryUrn",
+      "description": "A type of funerary object, specifically a vessel used to hold cremated remains.",
+      "origin": "ohm"
+    },
+    {
+      "name": "FuneraryVessel",
+      "description": "A vessel used in funerary contexts, such as an urn for cremated remains or a secondary vessel.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Grave",
+      "description": "A burial place, typically a hole dug in the ground. This can include various types of burials like pit graves, urn burials, and unurned b…",
+      "origin": "ohm"
+    },
+    {
+      "name": "Grave Goods",
+      "description": "Items buried with a body as part of a funeral rite.",
+      "origin": "induced"
+    },
+    {
+      "name": "GraveArtifact",
+      "description": "An artifact found within a grave context.",
+      "origin": "induced"
+    },
+    {
+      "name": "GraveChamber",
+      "description": "An internal chamber within a grave, often for containing the deceased or grave goods.",
+      "origin": "induced"
+    },
+    {
+      "name": "GraveFill",
+      "description": "The material that fills a grave, which can include soil, ash, grave goods, and remains.",
+      "origin": "induced"
+    },
+    {
+      "name": "GraveGoods",
+      "description": "Objects found within a grave, often placed with the deceased. In this context, it refers to pottery fragments and complete vessels.",
+      "origin": "induced"
+    },
+    {
+      "name": "GraveInfill",
+      "description": "The material used to fill a grave after burial or deposition.",
+      "origin": "induced"
+    },
+    {
+      "name": "GraveInventory",
+      "description": "Objects found within a grave that were buried with the deceased.",
+      "origin": "ohm"
+    },
+    {
+      "name": "GraveMound",
+      "description": "An artificial mound of earth or stones covering a grave or group of graves.",
+      "origin": "induced"
+    },
+    {
+      "name": "GravePit",
+      "description": "A pit grave, a type of burial where the body or ashes are placed in a pit dug into the ground.",
+      "origin": "ohm"
+    },
+    {
+      "name": "GraveStructure",
+      "description": "Any construction associated with a grave, such as a surrounding enclosure or mound.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Hamlet",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "HumanBoneFragment",
+      "description": "A fragment of human bone, often found in archaeological contexts.",
+      "origin": "ohm"
+    },
+    {
+      "name": "HumanRemains",
+      "description": "The physical remains of a human body, in this context, cremated bone fragments.",
+      "origin": "induced"
+    },
+    {
+      "name": "Humus",
+      "description": "Dark organic material in soil, formed from decomposition of plant and animal matter.",
+      "origin": "induced"
+    },
+    {
+      "name": "Industrial",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Jar",
+      "description": "A container, typically made of earthenware, with a wide mouth and body and a narrower neck.",
+      "origin": "induced"
+    },
+    {
+      "name": "Ladle",
+      "description": "A large long-handled spoon with a cup-shaped bowl, used for serving soup, stew, or other liquids.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Landuse",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Lid",
+      "description": "A cover for a container, in this context, potentially for an urn.",
+      "origin": "ohm"
+    },
+    {
+      "name": "LinguisticBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "LusatianCulture",
+      "description": "An archaeological culture that flourished in Central Europe from the late Bronze Age to the early Iron Age.",
+      "origin": "ohm"
+    },
+    {
+      "name": "LuzycaCulture",
+      "description": "Represents the Lusatian culture, an archaeological culture of the Late Bronze and Early Iron Age.",
+      "origin": "ohm"
+    },
+    {
+      "name": "LuzytianCulture",
+      "description": "Refers to the Lusatian culture, an archaeological culture of the Late Bronze and Early Iron Age.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Movement",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "MovementRelation",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "NaturalEvent",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Object",
+      "description": "Root class. Every OHM thing carries identity, time bounds, provenance, and a layer.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Offering",
+      "description": "An object or set of objects presented as a gift or sacrifice, often in a ritual or burial context.",
+      "origin": "induced"
+    },
+    {
+      "name": "OfferingObject",
+      "description": "An object intentionally placed as a votive offering, often in a ritual or burial context.",
+      "origin": "ohm"
+    },
+    {
+      "name": "OfferingPit",
+      "description": "A pit or depression in the ground used for making offerings, often containing ceramic fragments or other artifacts.",
+      "origin": "ohm"
+    },
+    {
+      "name": "PartOfRelation",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Period",
+      "description": "A named historical period (PeriodO-bound, spatially scoped).",
+      "origin": "ohm"
+    },
+    {
+      "name": "Pin",
+      "description": "A small, slender piece of metal, plastic, or other material, used for fastening, pinning, or marking.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Pit",
+      "description": "A hole or depression in the ground, often dug for archaeological excavation or as a burial feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "PitGrave",
+      "description": "A type of grave characterized by a pit dug into the ground, often containing an urn or the remains of a cremation.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Place",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "PoliticalBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "PoliticalEvent",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "PostHole",
+      "description": "A hole dug into the ground, often for structural support or as part of an archaeological feature.",
+      "origin": "induced"
+    },
+    {
+      "name": "Pot",
+      "description": "A container, typically rounded or cylindrical and made of clay or a similar material.",
+      "origin": "induced"
+    },
+    {
+      "name": "Pottery",
+      "description": "Objects made from clay and hardened by heat, often used as vessels or containers.",
+      "origin": "induced"
+    },
+    {
+      "name": "PotteryFragment",
+      "description": "Fragment of ceramic material, often found in archaeological contexts.",
+      "origin": "induced"
+    },
+    {
+      "name": "PotteryVessel",
+      "description": "A container made of fired clay, used for various purposes including storage, cooking, and burial rituals.",
+      "origin": "induced"
+    },
+    {
+      "name": "Relation",
+      "description": "Typed grouping of features by role. A relation is itself a time-bounded object.",
+      "origin": "ohm"
+    },
+    {
+      "name": "RelationMember",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Site",
+      "description": "Archaeological / historical site, not necessarily a settlement.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Soil",
+      "description": "The upper layer of earth in which plants grow, a black or dark brown material typically consisting of a mixture of organic remains, clay,…",
+      "origin": "induced"
+    },
+    {
+      "name": "SoilDeposit",
+      "description": "Material filling an archaeological feature, often consisting of soil, organic matter, and artifacts.",
+      "origin": "induced"
+    },
+    {
+      "name": "Stone",
+      "description": "Naturally occurring solid aggregate of minerals or mineraloids, often found in archaeological contexts.",
+      "origin": "induced"
+    },
+    {
+      "name": "StoneSetting",
+      "description": "A construction or arrangement of stones, often found in archaeological contexts.",
+      "origin": "induced"
+    },
+    {
+      "name": "Succession",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "SymbolicGrave",
+      "description": "A grave that does not contain the body of the person it commemorates, often due to lack of remains or intentional symbolic burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Timeline",
+      "description": "First-class alt-history fork. Timelines form a tree via ohm:parentTimeline.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Town",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Transportation",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Urn",
+      "description": "A container, typically made of pottery, used for holding the ashes of a cremated person.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Urn Burial",
+      "description": "A type of burial where the cremated remains of a deceased person are placed in an urn.",
+      "origin": "induced"
+    },
+    {
+      "name": "UrnBurial",
+      "description": "A type of burial where the deceased's cremated remains are placed in an urn.",
+      "origin": "ohm"
+    },
+    {
+      "name": "UrnGrave",
+      "description": "A grave where the ashes of a cremated person are placed in an urn.",
+      "origin": "ohm"
+    },
+    {
+      "name": "UrnlessGrave",
+      "description": "A type of grave that does not contain an urn for cremated remains.",
+      "origin": "induced"
+    },
+    {
+      "name": "Vase",
+      "description": "A container, typically one that is taller than it is wide, used for holding cut flowers or as a decorative object.",
+      "origin": "induced"
+    },
+    {
+      "name": "Vessel",
+      "description": "A container, typically made of pottery, used for holding liquids or other substances.",
+      "origin": "ohm"
+    },
+    {
+      "name": "Village",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Water",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "Waterway",
+      "description": "",
+      "origin": "ohm"
+    }
+  ],
+  "datatype_properties": [
+    {
+      "name": "archaeologicalCultureName",
+      "domain": "ArchaeologicalCulture",
+      "range": "string",
+      "description": "The name of the archaeological culture.",
+      "origin": "arch"
+    },
+    {
+      "name": "chronologyPhase",
+      "domain": "ArchaeologicalCulture",
+      "range": "string",
+      "description": "Specific phase within a chronological period.",
+      "origin": "induced"
+    },
+    {
+      "name": "developmentalPhase",
+      "domain": "ArchaeologicalCulture",
+      "range": "integer",
+      "description": "The phase number within a developmental period.",
+      "origin": "ohm"
+    },
+    {
+      "name": "developmentPhase",
+      "domain": "ArchaeologicalCulture",
+      "range": "any",
+      "description": "The specific development phase within an archaeological period.",
+      "origin": "ohm"
+    },
+    {
+      "name": "chronologicalPeriod",
+      "domain": "ArchaeologicalFeature",
+      "range": "any",
+      "description": "The specific cultural period to which an archaeological feature belongs.",
+      "origin": "induced"
+    },
+    {
+      "name": "chronologicalPhase",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The specific phase within a chronological period.",
+      "origin": "ohm"
+    },
+    {
+      "name": "chronology",
+      "domain": "ArchaeologicalFeature",
+      "range": "any",
+      "description": "Associates an archaeological feature with a specific cultural period.",
+      "origin": "induced"
+    },
+    {
+      "name": "condition",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The condition of the object or feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromYear",
+      "domain": "Object",
+      "range": "number",
+      "description": "Inclusive lower bound. Real-valued year; integer part = proleptic Gregorian year (negative = BCE).",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToYear",
+      "domain": "ArchaeologicalFeature",
+      "range": "number",
+      "description": "Exclusive upper bound. May be omitted to mean 'still extant'.",
+      "origin": "ohm"
+    },
+    {
+      "name": "depth",
+      "domain": "Grave",
+      "range": "number",
+      "description": "The depth of the grave pit.",
+      "origin": "arch"
+    },
+    {
+      "name": "diameter",
+      "domain": "ArchaeologicalFeature",
+      "range": "integer",
+      "description": "The diameter of a circular feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "dimension",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "Dimensions of the grave pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "dimensions",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The dimensions of the funerary pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "elevation",
+      "domain": "Feature",
+      "range": "number",
+      "description": "The ground level above sea level.",
+      "origin": "ohm"
+    },
+    {
+      "name": "fill",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The material that fills a feature, like a pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "fill_composition",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The composition of the fill within the burial chamber.",
+      "origin": "induced"
+    },
+    {
+      "name": "fill_material",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The material that filled the burial pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "fillComposition",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The composition of the material filling the funerary pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "fillMaterial",
+      "domain": "ArchaeologicalFeature",
+      "range": "any",
+      "description": "The material that fills the post hole.",
+      "origin": "induced"
+    },
+    {
+      "name": "fragmentCount",
+      "domain": "ArchaeologicalFeature",
+      "range": "integer",
+      "description": "The total number of ceramic fragments.",
+      "origin": "induced"
+    },
+    {
+      "name": "gridReference",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "Grid reference for the location of the grave.",
+      "origin": "induced"
+    },
+    {
+      "name": "gridSquare",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The identifier of the grid square.",
+      "origin": "ohm"
+    },
+    {
+      "name": "horizontalDimensions",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The dimensions of the grave in horizontal projection.",
+      "origin": "ohm"
+    },
+    {
+      "name": "inventoryCount",
+      "domain": "ArchaeologicalFeature",
+      "range": "integer",
+      "description": "Count of items in the inventory.",
+      "origin": "induced"
+    },
+    {
+      "name": "layer",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "Partition key into the PostGIS ohm_prod schema.",
+      "origin": "ohm"
+    },
+    {
+      "name": "layer_description",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "Description of the stratigraphic layer.",
+      "origin": "ohm"
+    },
+    {
+      "name": "layer_name",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The name or identifier of the layer in which the feature was found.",
+      "origin": "induced"
+    },
+    {
+      "name": "layerDepth",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The depth or position of the humus layer.",
+      "origin": "induced"
+    },
+    {
+      "name": "layerName",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The name or designation of the humus layer.",
+      "origin": "induced"
+    },
+    {
+      "name": "length",
+      "domain": "ArchaeologicalFeature",
+      "range": "number",
+      "description": "The length of the archaeological feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "name",
+      "domain": "FuneraryVessel",
+      "range": "integer",
+      "description": "The sequential number assigned to the vessel.",
+      "origin": "ohm"
+    },
+    {
+      "name": "note",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "orientation",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The orientation of the funerary pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "ovalShape",
+      "domain": "ArchaeologicalFeature",
+      "range": "boolean",
+      "description": "Indicates if the feature has an oval shape.",
+      "origin": "induced"
+    },
+    {
+      "name": "profileShape",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The shape of the post hole in profile.",
+      "origin": "induced"
+    },
+    {
+      "name": "quadrant",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "Quadrant identifier for the burial.",
+      "origin": "induced"
+    },
+    {
+      "name": "shape",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The shape of the archaeological feature.",
+      "origin": "induced"
+    },
+    {
+      "name": "sourceRef",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "Identifier for an inventory item.",
+      "origin": "ohm"
+    },
+    {
+      "name": "tableReference",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "A reference to a table, likely containing further details.",
+      "origin": "ohm"
+    },
+    {
+      "name": "thickness",
+      "domain": "Pit",
+      "range": "integer",
+      "description": "The maximum thickness of the pit fill.",
+      "origin": "ohm"
+    },
+    {
+      "name": "verticalCrossSectionShape",
+      "domain": "ArchaeologicalFeature",
+      "range": "string",
+      "description": "The shape of the feature's vertical cross-section.",
+      "origin": "induced"
+    },
+    {
+      "name": "width",
+      "domain": "ArchaeologicalFeature",
+      "range": "number",
+      "description": "The width of the archaeological feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "chronologyPeriod",
+      "domain": "ArchaeologicalFind",
+      "range": "string",
+      "description": "The chronological period associated with the burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "inventoryItemType",
+      "domain": "ArchaeologicalFind",
+      "range": "string",
+      "description": "The type of item in an inventory.",
+      "origin": "induced"
+    },
+    {
+      "name": "inventoryNumber",
+      "domain": "ArchaeologicalFind",
+      "range": "string",
+      "description": "An inventory or accession number for an archaeological find.",
+      "origin": "induced"
+    },
+    {
+      "name": "archaeologicalPeriodName",
+      "domain": "ArchaeologicalPeriod",
+      "range": "string",
+      "description": "The name of the archaeological period.",
+      "origin": "arch"
+    },
+    {
+      "name": "archaeologicalPeriodPhase",
+      "domain": "ArchaeologicalPeriod",
+      "range": "string",
+      "description": "The developmental phase within an archaeological period.",
+      "origin": "ohm"
+    },
+    {
+      "name": "periodName",
+      "domain": "ArchaeologicalPeriod",
+      "range": "string",
+      "description": "The name of the cultural period.",
+      "origin": "ohm"
+    },
+    {
+      "name": "ceramicFragmentCount",
+      "domain": "ArchaeologicalSite",
+      "range": "integer",
+      "description": "The number of ceramic fragments found.",
+      "origin": "induced"
+    },
+    {
+      "name": "vesselCount",
+      "domain": "ArchaeologicalSite",
+      "range": "integer",
+      "description": "The number of ceramic vessels discovered at an archaeological site.",
+      "origin": "induced"
+    },
+    {
+      "name": "artifactType",
+      "domain": "Artifact",
+      "range": "string",
+      "description": "The type of artifact.",
+      "origin": "induced"
+    },
+    {
+      "name": "bowlNumber",
+      "domain": "Bowl",
+      "range": "string",
+      "description": "The inventory number of the bowl covering the urn.",
+      "origin": "induced"
+    },
+    {
+      "name": "artifactMaterial",
+      "domain": "BronzeArtifact",
+      "range": "string",
+      "description": "The material of the artifact.",
+      "origin": "ohm"
+    },
+    {
+      "name": "age",
+      "domain": "Burial",
+      "range": "string",
+      "description": "Age of the deceased child.",
+      "origin": "induced"
+    },
+    {
+      "name": "burialType",
+      "domain": "Burial",
+      "range": "any",
+      "description": "The type of burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "deceasedAge",
+      "domain": "Burial",
+      "range": "string",
+      "description": "The age of the deceased.",
+      "origin": "ohm"
+    },
+    {
+      "name": "deceasedSex",
+      "domain": "Burial",
+      "range": "string",
+      "description": "The sex of the deceased.",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveCondition",
+      "domain": "Burial",
+      "range": "string",
+      "description": "The condition of the grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveOutline",
+      "domain": "Burial",
+      "range": "string",
+      "description": "Description of the grave's outline.",
+      "origin": "induced"
+    },
+    {
+      "name": "graveShape",
+      "domain": "Burial",
+      "range": "string",
+      "description": "The shape of the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveType",
+      "domain": "Burial",
+      "range": "any",
+      "description": "The type of grave (e.g., cremation, inhumation).",
+      "origin": "induced"
+    },
+    {
+      "name": "numberOfFragments",
+      "domain": "Burial",
+      "range": "integer",
+      "description": "The number of ceramic fragments found in the burial.",
+      "origin": "induced"
+    },
+    {
+      "name": "numberOfVessels",
+      "domain": "Burial",
+      "range": "integer",
+      "description": "The number of vessels represented by ceramic fragments.",
+      "origin": "induced"
+    },
+    {
+      "name": "sex",
+      "domain": "Burial",
+      "range": "string",
+      "description": "The sex of the deceased.",
+      "origin": "induced"
+    },
+    {
+      "name": "source",
+      "domain": "Burial",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveChamberDepth",
+      "domain": "BurialChamber",
+      "range": "integer",
+      "description": "The depth of the grave chamber.",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveDepth",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The depth of the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveFillComposition",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The composition of the material filling the grave pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "graveGoodsDepth",
+      "domain": "BurialPit",
+      "range": "number",
+      "description": "The depth at which grave goods were deposited.",
+      "origin": "arch"
+    },
+    {
+      "name": "gravePitCrossSectionDepth",
+      "domain": "BurialPit",
+      "range": "number",
+      "description": "Depth of the irregular vertical cross-section of the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "gravePitCrossSectionShape",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The shape of the grave pit in vertical cross-section.",
+      "origin": "ohm"
+    },
+    {
+      "name": "gravePitDepth",
+      "domain": "GravePit",
+      "range": "number",
+      "description": "The depth of the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "gravePitDimensions",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The dimensions of the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "gravePitFill",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "Description of the material filling the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "gravePitLength",
+      "domain": "BurialPit",
+      "range": "number",
+      "description": "The length of the grave pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "gravePitOrientation",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The orientation of the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "gravePitPlanShape",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The shape of the grave pit in plan view.",
+      "origin": "ohm"
+    },
+    {
+      "name": "gravePitShape",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The shape of the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "gravePitWidth",
+      "domain": "BurialPit",
+      "range": "number",
+      "description": "The width of the grave pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "horizontalShape",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The shape of the pit in horizontal projection.",
+      "origin": "induced"
+    },
+    {
+      "name": "pitDepth",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The depth of the pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "pitShape",
+      "domain": "BurialPit",
+      "range": "string",
+      "description": "The shape of the pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "urnCondition",
+      "domain": "BurialUrn",
+      "range": "string",
+      "description": "The condition of the urn upon discovery.",
+      "origin": "ohm"
+    },
+    {
+      "name": "urnContents",
+      "domain": "BurialUrn",
+      "range": "string",
+      "description": "Contents found inside the urn.",
+      "origin": "ohm"
+    },
+    {
+      "name": "urnNumber",
+      "domain": "Urn",
+      "range": "integer",
+      "description": "The sequential number assigned to the vessel.",
+      "origin": "ohm"
+    },
+    {
+      "name": "urnType",
+      "domain": "BurialUrn",
+      "range": "any",
+      "description": "The type of urn.",
+      "origin": "ohm"
+    },
+    {
+      "name": "ceramicFragmentType",
+      "domain": "CeramicFragment",
+      "range": "string",
+      "description": "Type of ceramic fragments found.",
+      "origin": "ohm"
+    },
+    {
+      "name": "numberOfCeramicFragments",
+      "domain": "CeramicFragment",
+      "range": "integer",
+      "description": "The number of ceramic fragments found in the grave.",
+      "origin": "induced"
+    },
+    {
+      "name": "numberOfVesselsFromFragments",
+      "domain": "CeramicFragment",
+      "range": "integer",
+      "description": "The estimated number of vessels from pottery fragments.",
+      "origin": "ohm"
+    },
+    {
+      "name": "quantity",
+      "domain": "CeramicFragment",
+      "range": "string",
+      "description": "The quantity of ceramic fragments found.",
+      "origin": "ohm"
+    },
+    {
+      "name": "inventoryCode",
+      "domain": "CeramicVessel",
+      "range": "string",
+      "description": "Code for an inventory item.",
+      "origin": "induced"
+    },
+    {
+      "name": "inventoryType",
+      "domain": "CeramicVessel",
+      "range": "string",
+      "description": "The type of ceramic vessel.",
+      "origin": "induced"
+    },
+    {
+      "name": "vesselCondition",
+      "domain": "CeramicVessel",
+      "range": "string",
+      "description": "The condition of a vessel.",
+      "origin": "induced"
+    },
+    {
+      "name": "vesselContents",
+      "domain": "CeramicVessel",
+      "range": "string",
+      "description": "The contents of a vessel found as grave goods.",
+      "origin": "arch"
+    },
+    {
+      "name": "vesselFunction",
+      "domain": "CeramicVessel",
+      "range": "string",
+      "description": "The function of the vessel within the grave (e.g., urn, container).",
+      "origin": "ohm"
+    },
+    {
+      "name": "vesselInventoryId",
+      "domain": "CeramicVessel",
+      "range": "string",
+      "description": "The inventory identifier for the vessel.",
+      "origin": "ohm"
+    },
+    {
+      "name": "vesselNumber",
+      "domain": "CeramicVessel",
+      "range": "integer",
+      "description": "The sequential number assigned to the vessel.",
+      "origin": "ohm"
+    },
+    {
+      "name": "vesselOrientation",
+      "domain": "CeramicVessel",
+      "range": "string",
+      "description": "The orientation of the pottery vessel.",
+      "origin": "ohm"
+    },
+    {
+      "name": "vesselType",
+      "domain": "CeramicVessel",
+      "range": "string",
+      "description": "The type of ceramic vessel.",
+      "origin": "ohm"
+    },
+    {
+      "name": "humanRemainsType",
+      "domain": "CremationBurial",
+      "range": "any",
+      "description": "The type of human remains.",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveOrientation",
+      "domain": "CremationGrave",
+      "range": "string",
+      "description": "The orientation of the grave.",
+      "origin": "induced"
+    },
+    {
+      "name": "adminLevel",
+      "domain": "Feature",
+      "range": "integer",
+      "description": "OSM-style hierarchical depth, 1 (highest) to 12 (lowest).",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveDimensions",
+      "domain": "Feature",
+      "range": "string",
+      "description": "The dimensions of the grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "verticalShape",
+      "domain": "Feature",
+      "range": "string",
+      "description": "The shape of the grave pit in vertical cross-section.",
+      "origin": "induced"
+    },
+    {
+      "name": "inventoryId",
+      "domain": "FuneraryObject",
+      "range": "string",
+      "description": "The inventory number assigned to a funerary object.",
+      "origin": "induced"
+    },
+    {
+      "name": "numberOfPotteryFragments",
+      "domain": "FuneraryObject",
+      "range": "integer",
+      "description": "The count of pottery fragments found.",
+      "origin": "induced"
+    },
+    {
+      "name": "vesselInventoryNumber",
+      "domain": "FuneraryVessel",
+      "range": "string",
+      "description": "The inventory number of the vessel.",
+      "origin": "induced"
+    },
+    {
+      "name": "graveFill",
+      "domain": "Grave",
+      "range": "any",
+      "description": "The material filling the grave.",
+      "origin": "arch"
+    },
+    {
+      "name": "graveFillDescription",
+      "domain": "Grave",
+      "range": "string",
+      "description": "Description of the grave fill.",
+      "origin": "arch"
+    },
+    {
+      "name": "graveFillMaterial",
+      "domain": "Grave",
+      "range": "string",
+      "description": "The material that fills the grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveGoodsCount",
+      "domain": "Grave",
+      "range": "integer",
+      "description": "The number of items found as grave goods.",
+      "origin": "induced"
+    },
+    {
+      "name": "graveGoodsDepthFrom",
+      "domain": "Grave",
+      "range": "number",
+      "description": "The starting depth of the grave goods.",
+      "origin": "arch"
+    },
+    {
+      "name": "graveGoodsDepthTo",
+      "domain": "Grave",
+      "range": "number",
+      "description": "The ending depth of the grave goods.",
+      "origin": "arch"
+    },
+    {
+      "name": "graveGoodsPlacement",
+      "domain": "Grave",
+      "range": "string",
+      "description": "The depth at which grave goods were deposited.",
+      "origin": "induced"
+    },
+    {
+      "name": "graveLength",
+      "domain": "Grave",
+      "range": "number",
+      "description": "The length of the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "gravePitCrossSection",
+      "domain": "Grave",
+      "range": "string",
+      "description": "The cross-sectional shape of the burial pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveWidth",
+      "domain": "Grave",
+      "range": "number",
+      "description": "The width of the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "potteryFragmentCount",
+      "domain": "Grave",
+      "range": "integer",
+      "description": "The total number of pottery fragments found.",
+      "origin": "induced"
+    },
+    {
+      "name": "vesselPlacement",
+      "domain": "Grave",
+      "range": "string",
+      "description": "How the dipper was placed.",
+      "origin": "ohm"
+    },
+    {
+      "name": "graveFillColor",
+      "domain": "GraveFill",
+      "range": "string",
+      "description": "The color of the grave fill.",
+      "origin": "ohm"
+    },
+    {
+      "name": "inventoryItemCount",
+      "domain": "GraveGoods",
+      "range": "integer",
+      "description": "The number of items in the inventory.",
+      "origin": "induced"
+    },
+    {
+      "name": "inventoryReference",
+      "domain": "GraveGoods",
+      "range": "string",
+      "description": "Reference to the inventory of items found.",
+      "origin": "induced"
+    },
+    {
+      "name": "humanRemainsCondition",
+      "domain": "HumanRemains",
+      "range": "string",
+      "description": "The condition of the cremated human remains.",
+      "origin": "arch"
+    },
+    {
+      "name": "author",
+      "domain": "Object",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFrom",
+      "domain": "Object",
+      "range": "datetime",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromDay",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromHour",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromMinute",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromMonth",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateFromSecond",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateTo",
+      "domain": "Object",
+      "range": "datetime",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToDay",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToHour",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToMinute",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToMonth",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "dateToSecond",
+      "domain": "Object",
+      "range": "integer",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "reliability",
+      "domain": "Object",
+      "range": "any",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "sourceType",
+      "domain": "Object",
+      "range": "any",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "potteryType",
+      "domain": "Pottery",
+      "range": "string",
+      "description": "The specific type or classification of the pottery.",
+      "origin": "ohm"
+    },
+    {
+      "name": "potteryFragmentType",
+      "domain": "PotteryFragment",
+      "range": "string",
+      "description": "The type or classification of the pottery fragment.",
+      "origin": "ohm"
+    },
+    {
+      "name": "role",
+      "domain": "RelationMember",
+      "range": "string",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "divergencePoint",
+      "domain": "Timeline",
+      "range": "number",
+      "description": "Year (in ohm:dateFromYear units) at which the timeline diverges from its parent.",
+      "origin": "ohm"
+    },
+    {
+      "name": "timelineMode",
+      "domain": "Timeline",
+      "range": "any",
+      "description": "",
+      "origin": "ohm"
+    }
+  ],
+  "object_properties": [
+    {
+      "name": "associatedWith",
+      "domain": "Grave",
+      "range": "ArchaeologicalCulture",
+      "description": "An offering pit associated with a grave pit.",
+      "origin": "archont"
+    },
+    {
+      "name": "isAssociatedWith",
+      "domain": "FuneraryObject",
+      "range": "Burial",
+      "description": "Indicates that a vessel is associated with grave goods.",
+      "origin": "ohm"
+    },
+    {
+      "name": "partOfCulture",
+      "domain": "Grave",
+      "range": "LusatianCulture",
+      "description": "The culture to which this burial belongs.",
+      "origin": "ohm"
+    },
+    {
+      "name": "associatedCulture",
+      "domain": "Grave",
+      "range": "ArchaeologicalCulture",
+      "description": "Links a burial to the associated culture.",
+      "origin": "ohm"
+    },
+    {
+      "name": "associatedPeriod",
+      "domain": "Burial",
+      "range": "ArchaeologicalPeriod",
+      "description": "The cultural period associated with the feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "contains",
+      "domain": "Grave",
+      "range": "ArchaeologicalFeature",
+      "description": "Funerary objects found within the grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "contains_vessel",
+      "domain": "Grave",
+      "range": "CeramicVessel",
+      "description": "Indicates the funerary urn found within the burial pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsArtifact",
+      "domain": "Grave",
+      "range": "BronzeArtifact",
+      "description": "Artifact found within the urn burial.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsBurial",
+      "domain": "Grave",
+      "range": "Burial",
+      "description": "A burial contained within a grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsCeramicFragment",
+      "domain": "Grave",
+      "range": "CeramicFragment",
+      "description": "Ceramic fragments found within the grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsFragment",
+      "domain": "GraveGoods",
+      "range": "CeramicFragment",
+      "description": "A burial that contains fragments of bronze objects.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsGrave",
+      "domain": "ArchaeologicalFeature",
+      "range": "Grave",
+      "description": "A grave pit that contains an urn burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsGraveGoods",
+      "domain": "ArchaeologicalFeature",
+      "range": "GraveGoods",
+      "description": "Relates a grave to the grave goods found within it.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsObject",
+      "domain": "ArchaeologicalFeature",
+      "range": "CeramicVessel",
+      "description": "An object contained within the grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsOffering",
+      "domain": "Grave",
+      "range": "FuneraryOffering",
+      "description": "Indicates that this object contains offerings.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsPotteryFragment",
+      "domain": "GraveGoods",
+      "range": "PotteryFragment",
+      "description": "A pottery fragment found within an urn burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsUrn",
+      "domain": "UrnBurial",
+      "range": "ArchaeologicalFind",
+      "description": "Indicates the funerary urn found within the burial pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsVessel",
+      "domain": "Grave",
+      "range": "Bowl",
+      "description": "Relates a grave feature to a vessel it contains.",
+      "origin": "ohm"
+    },
+    {
+      "name": "filledWith",
+      "domain": "Pit",
+      "range": "Humus",
+      "description": "Specifies the material that fills the archaeological feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "foundInLayer",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalLayer",
+      "description": "Indicates the layer in which a funerary object was found.",
+      "origin": "ohm"
+    },
+    {
+      "name": "has_inventory",
+      "domain": "ArchaeologicalFeature",
+      "range": "FuneraryObject",
+      "description": "An object found within an archaeological feature.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasArchaeologicalPeriod",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalPeriod",
+      "description": "The archaeological period associated with a feature.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasArchaeologicalPhase",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalPhase",
+      "description": "The archaeological phase associated with a feature.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasArtifact",
+      "domain": "Grave",
+      "range": "Artifact",
+      "description": "Relates a grave pit to the artifacts found within it.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasCeramicFragment",
+      "domain": "Grave",
+      "range": "CeramicFragment",
+      "description": "Ceramic fragments found in the grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasCeramicVessel",
+      "domain": "ArchaeologicalFeature",
+      "range": "CeramicVessel",
+      "description": "Links a grave chamber to any ceramic vessels it contains.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasComponent",
+      "domain": "Grave",
+      "range": "ArchaeologicalFeature",
+      "description": "A bronze pin that is part of the grave goods.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasFragment",
+      "domain": "GraveGoods",
+      "range": "BronzeFragment",
+      "description": "A fragment of pottery belonging to the urn.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasGrave",
+      "domain": "ArchaeologicalFeature",
+      "range": "Grave",
+      "description": "The grave associated with the urn burial.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasGravePit",
+      "domain": "Grave",
+      "range": "BurialPit",
+      "description": "Relates an archaeological feature to its grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasHumanRemains",
+      "domain": "CremationGrave",
+      "range": "HumanRemains",
+      "description": "Human remains found within the archaeological feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasInventory",
+      "domain": "Burial",
+      "range": "ArchaeologicalFind",
+      "description": "An object that is part of the inventory of a feature.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasMember",
+      "domain": "Burial",
+      "range": "BronzePin",
+      "description": "Indicates that a burial has ceramics as a part.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasPart",
+      "domain": "Grave",
+      "range": "ArchaeologicalFeature",
+      "description": "Indicates that a burial has ceramics as a part.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasPeriod",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalPeriod",
+      "description": "Indicates the archaeological period associated with a site.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasPhase",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalPhase",
+      "description": "Associates an archaeological feature with a specific phase.",
+      "origin": "induced"
+    },
+    {
+      "name": "isFeatureOf",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalSite",
+      "description": "Links a burial pit to a broader archaeological feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "isLocatedIn",
+      "domain": "Grave",
+      "range": "AdministrativeBoundary",
+      "description": "Indicates the funerary pit in which the grave object is located.",
+      "origin": "ohm"
+    },
+    {
+      "name": "locatedIn",
+      "domain": "Grave",
+      "range": "AdministrativeBoundary",
+      "description": "Relates a feature to the geographical region it is located within.",
+      "origin": "ohm"
+    },
+    {
+      "name": "locatedInLayer",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalFeature",
+      "description": "A burial located within a specific archaeological layer.",
+      "origin": "ohm"
+    },
+    {
+      "name": "partOf",
+      "domain": "CeramicFragment",
+      "range": "ArchaeologicalObject",
+      "description": "The urn burial that the funerary vessel is part of.",
+      "origin": "ohm"
+    },
+    {
+      "name": "partOfBurial",
+      "domain": "CeramicFragment",
+      "range": "Burial",
+      "description": "The burial that this stone setting is part of.",
+      "origin": "ohm"
+    },
+    {
+      "name": "partOfGrave",
+      "domain": "ArchaeologicalFeature",
+      "range": "CremationGrave",
+      "description": "Indicates that this grave is a part of or an addition to another grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "partOfGraveFill",
+      "domain": "ArchaeologicalFeature",
+      "range": "Grave",
+      "description": "Bronze artifacts that are part of the grave fill.",
+      "origin": "induced"
+    },
+    {
+      "name": "partOfGravePit",
+      "domain": "ArchaeologicalFeature",
+      "range": "GravePit",
+      "description": "Indicates that a ceramic vessel is part of a grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "partOfPeriod",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalPeriod",
+      "description": "The historical period to which this grave belongs.",
+      "origin": "ohm"
+    },
+    {
+      "name": "partOfSite",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalSite",
+      "description": "Indicates the archaeological site to which a layer belongs.",
+      "origin": "ohm"
+    },
+    {
+      "name": "period",
+      "domain": "ArchaeologicalFeature",
+      "range": "ArchaeologicalPeriod",
+      "description": "Links an archaeological feature to its chronological period.",
+      "origin": "ohm"
+    },
+    {
+      "name": "associatedWithPeriod",
+      "domain": "Burial",
+      "range": "CulturalPeriod",
+      "description": "Indicates the archaeological period associated with a burial.",
+      "origin": "induced"
+    },
+    {
+      "name": "partOfFeature",
+      "domain": "ArchaeologicalFind",
+      "range": "ArchaeologicalFeature",
+      "description": "Indicates that this post hole is a component of a larger archaeological feature.",
+      "origin": "ohm"
+    },
+    {
+      "name": "isPartOf",
+      "domain": "Grave",
+      "range": "Culture",
+      "description": "Relates an archaeological site to the larger geographical region it is part of.",
+      "origin": "ohm"
+    },
+    {
+      "name": "foundIn",
+      "domain": "CeramicFragment",
+      "range": "Burial",
+      "description": "The archaeological site or context where the object was found.",
+      "origin": "ohm"
+    },
+    {
+      "name": "adminCentre",
+      "domain": "ArchaeologicalSite",
+      "range": "Place",
+      "description": "Relates a grave object to the archaeological site where it was found.",
+      "origin": "ohm"
+    },
+    {
+      "name": "associatedWithCulture",
+      "domain": "Grave",
+      "range": "LusatianCulture",
+      "description": "Relates an archaeological site to the culture it is associated with.",
+      "origin": "ohm"
+    },
+    {
+      "name": "belongsToPeriod",
+      "domain": "Burial",
+      "range": "ArchaeologicalPeriod",
+      "description": "The historical period to which this burial belongs.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasBurial",
+      "domain": "ArchaeologicalSite",
+      "range": "Burial",
+      "description": "An archaeological site that contains a burial.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasCulture",
+      "domain": "ArchaeologicalSite",
+      "range": "Culture",
+      "description": "Indicates the culture associated with an archaeological site.",
+      "origin": "induced"
+    },
+    {
+      "name": "innerBoundary",
+      "domain": "BoundaryRelation",
+      "range": "PoliticalBoundary",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsBronzePin",
+      "domain": "Bowl",
+      "range": "BronzePin",
+      "description": "A bronze pin found in the inventory.",
+      "origin": "ohm"
+    },
+    {
+      "name": "partOfGraveGoods",
+      "domain": "Bowl",
+      "range": "GraveGoods",
+      "description": "The grave goods that these funerary furnishings are part of.",
+      "origin": "induced"
+    },
+    {
+      "name": "accompaniedBy",
+      "domain": "FuneraryVessel",
+      "range": "FuneraryVessel",
+      "description": "A funerary vessel that is accompanied by grave goods.",
+      "origin": "induced"
+    },
+    {
+      "name": "belongsToCulture",
+      "domain": "Grave",
+      "range": "ArchaeologicalCulture",
+      "description": "Indicates the cultural affiliation of a burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "contains_grave_goods",
+      "domain": "Grave",
+      "range": "FuneraryObject",
+      "description": "Grave goods found in the burial chamber.",
+      "origin": "induced"
+    },
+    {
+      "name": "contains_urn",
+      "domain": "Grave",
+      "range": "BurialUrn",
+      "description": "An urn found within the burial.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsBronzeArtifact",
+      "domain": "Burial",
+      "range": "BronzeArtifact",
+      "description": "Links a burial to bronze artifacts found within it.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsBrooch",
+      "domain": "Burial",
+      "range": "Brooch",
+      "description": "Links a burial chamber to the brooches it contains.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsCeramicVessel",
+      "domain": "Burial",
+      "range": "CeramicVessel",
+      "description": "Links grave inventory to ceramic vessels.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsCremationRemains",
+      "domain": "Burial",
+      "range": "CremationRemains",
+      "description": "Indicates the presence of cremation remains in the fill.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsFuneraryObject",
+      "domain": "Burial",
+      "range": "FuneraryObject",
+      "description": "A funerary object contained within a cremation burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsFuneraryUrn",
+      "domain": "Burial",
+      "range": "FuneraryUrn",
+      "description": "A burial that contains a funerary urn.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsFuneraryVessel",
+      "domain": "Burial",
+      "range": "FuneraryVessel",
+      "description": "A funerary vessel found within a burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsGravePit",
+      "domain": "Grave",
+      "range": "Grave",
+      "description": "A grave that contains a grave pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsHumanRemains",
+      "domain": "Grave",
+      "range": "CremationBurial",
+      "description": "A cremation burial that contains human remains.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsPottery",
+      "domain": "Grave",
+      "range": "PotteryFragment",
+      "description": "Indicates a pottery vessel contained within or associated with a grave object.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsRemains",
+      "domain": "Burial",
+      "range": "CrematedRemains",
+      "description": "A grave that contains burnt human remains.",
+      "origin": "induced"
+    },
+    {
+      "name": "culture",
+      "domain": "Grave",
+      "range": "ArchaeologicalCulture",
+      "description": "The archaeological culture associated with the burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasArchaeologicalFeature",
+      "domain": "Burial",
+      "range": "ArchaeologicalFeature",
+      "description": "An archaeological feature associated with the burial.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasBurialType",
+      "domain": "Grave",
+      "range": "CremationBurial",
+      "description": "The type of burial.",
+      "origin": "custom"
+    },
+    {
+      "name": "hasChronology",
+      "domain": "Grave",
+      "range": "ArchaeologicalPeriod",
+      "description": "The chronological period to which the burial belongs.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasFuneraryObject",
+      "domain": "Burial",
+      "range": "FuneraryObject",
+      "description": "Links a funerary pit to the objects found within it.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasFuneraryVessel",
+      "domain": "Burial",
+      "range": "FuneraryVessel",
+      "description": "Funerary vessels associated with the urn burial.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasGraveChamber",
+      "domain": "Burial",
+      "range": "GraveChamber",
+      "description": "The grave chamber associated with a burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasGraveFill",
+      "domain": "Burial",
+      "range": "GraveFill",
+      "description": "The material that fills the grave pit.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasGraveGood",
+      "domain": "Burial",
+      "range": "Grave Goods",
+      "description": "Grave goods associated with a burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasGraveGoods",
+      "domain": "Grave",
+      "range": "CeramicVessel",
+      "description": "Links a grave chamber to the goods it contains.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasInventoryItem",
+      "domain": "Grave",
+      "range": "BronzeArtifact",
+      "description": "A burial that has an inventory item.",
+      "origin": "archont"
+    },
+    {
+      "name": "hasPotteryFragment",
+      "domain": "Grave",
+      "range": "CeramicFragment",
+      "description": "Relates a burial to a pottery fragment found within it.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasStoneSetting",
+      "domain": "Grave",
+      "range": "ArchaeologicalFeature",
+      "description": "Links a grave to its stone setting.",
+      "origin": "induced"
+    },
+    {
+      "name": "isAdjacentTo",
+      "domain": "Grave",
+      "range": "CremationGrave",
+      "description": "Indicates a spatial relationship between two burials.",
+      "origin": "ohm"
+    },
+    {
+      "name": "isBurialType",
+      "domain": "Grave",
+      "range": "Burial",
+      "description": "The type of burial.",
+      "origin": "ohm"
+    },
+    {
+      "name": "isOfType",
+      "domain": "Grave",
+      "range": "ArchaeologicalCulture",
+      "description": "Indicates the type of human remains (e.g., 'burnt bones', 'ashes').",
+      "origin": "ohm"
+    },
+    {
+      "name": "containsBowl",
+      "domain": "BurialChamber",
+      "range": "Bowl",
+      "description": "Links an inventory to the bowls it contains.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsCrematedRemains",
+      "domain": "Grave",
+      "range": "CrematedRemains",
+      "description": "Object containing cremated remains.",
+      "origin": "archont"
+    },
+    {
+      "name": "containsCup",
+      "domain": "BurialChamber",
+      "range": "Cup",
+      "description": "A grave that contains a funerary cup.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsGraveFill",
+      "domain": "BurialChamber",
+      "range": "GraveFill",
+      "description": "Indicates a burial chamber that contains grave fill.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsPotteryVessel",
+      "domain": "BurialChamber",
+      "range": "PotteryVessel",
+      "description": "Links a burial chamber to the pottery vessels it contains.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasGraveStructure",
+      "domain": "BurialChamber",
+      "range": "GraveStructure",
+      "description": "A structural element within the burial chamber.",
+      "origin": "ohm"
+    },
+    {
+      "name": "coveredBy",
+      "domain": "Urn",
+      "range": "Bowl",
+      "description": "An object that covers another object.",
+      "origin": "induced"
+    },
+    {
+      "name": "isCoveredBy",
+      "domain": "BurialUrn",
+      "range": "CeramicVessel",
+      "description": "Indicates that an urn is covered by a pottery shard.",
+      "origin": "induced"
+    },
+    {
+      "name": "isUrnFor",
+      "domain": "Urn",
+      "range": "Burial",
+      "description": "The cremation for which the urn was used.",
+      "origin": "ohm"
+    },
+    {
+      "name": "placedOn",
+      "domain": "FuneraryVessel",
+      "range": "FuneraryUrn",
+      "description": "Indicates the base or stand on which the urn was placed.",
+      "origin": "ohm"
+    },
+    {
+      "name": "isFragmentOf",
+      "domain": "PotteryFragment",
+      "range": "BurialUrn",
+      "description": "Indicates that a ceramic assemblage is a fragment of a larger assemblage.",
+      "origin": "ohm"
+    },
+    {
+      "name": "isMadeOf",
+      "domain": "GraveGoods",
+      "range": "Ceramics",
+      "description": "Links a vessel to the material it is made from.",
+      "origin": "ohm"
+    },
+    {
+      "name": "madeOf",
+      "domain": "FuneraryObject",
+      "range": "Ceramics",
+      "description": "Links a brooch to its material.",
+      "origin": "ohm"
+    },
+    {
+      "name": "associatedWithGrave",
+      "domain": "CeramicVessel",
+      "range": "Grave",
+      "description": "A funerary object associated with a grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasVessel",
+      "domain": "GraveGoods",
+      "range": "CeramicVessel",
+      "description": "A funerary vessel that is part of the grave goods.",
+      "origin": "ohm"
+    },
+    {
+      "name": "isGraveGood",
+      "domain": "CeramicVessel",
+      "range": "Grave",
+      "description": "A funerary object that is a grave good.",
+      "origin": "ohm"
+    },
+    {
+      "name": "isUrn",
+      "domain": "CeramicVessel",
+      "range": "CeramicVessel",
+      "description": "Indicates if the inventory item is an urn.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsBurialUrn",
+      "domain": "CremationBurial",
+      "range": "BurialUrn",
+      "description": "The burial urn found within the cremation grave.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsCharcoal",
+      "domain": "CremationBurial",
+      "range": "Charcoal",
+      "description": "Charcoal fragments found within the urn.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasBurialUrn",
+      "domain": "CremationBurial",
+      "range": "BurialUrn",
+      "description": "Links a grave chamber to any burial urns it contains.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasUrn",
+      "domain": "UrnBurial",
+      "range": "Ceramics",
+      "description": "The burial urn found in the grave.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasBurialChamber",
+      "domain": "CremationGrave",
+      "range": "BurialChamber",
+      "description": "The burial chamber within the grave pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasCulturePeriod",
+      "domain": "CremationGrave",
+      "range": "CulturePeriod",
+      "description": "Links an object to a specific period within a culture.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasPottery",
+      "domain": "FuneraryObject",
+      "range": "Pottery",
+      "description": "Pottery found as part of the grave inventory.",
+      "origin": "induced"
+    },
+    {
+      "name": "isGraveGoodFor",
+      "domain": "GraveGoods",
+      "range": "Burial",
+      "description": "Links grave goods to the burial pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "associatedPhase",
+      "domain": "Grave",
+      "range": "ArchaeologicalPhase",
+      "description": "The archaeological phase associated with an object or site.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsBurntBones",
+      "domain": "Grave",
+      "range": "BurntBones",
+      "description": "A grave pit containing burnt bones.",
+      "origin": "archont"
+    },
+    {
+      "name": "containsCeramics",
+      "domain": "Grave",
+      "range": "Ceramics",
+      "description": "Ceramics found in the grave fill.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasGraveInventory",
+      "domain": "Grave",
+      "range": "GraveInventory",
+      "description": "The grave inventory associated with the grave.",
+      "origin": "induced"
+    },
+    {
+      "name": "isGraveOf",
+      "domain": "Grave",
+      "range": "Burial",
+      "description": "Links a grave to the person buried within it.",
+      "origin": "ohm"
+    },
+    {
+      "name": "memberOf",
+      "domain": "Grave",
+      "range": "ArchaeologicalCulture",
+      "description": "Relates an archaeological site to the culture it is associated with.",
+      "origin": "ohm"
+    },
+    {
+      "name": "isGraveGoodsFor",
+      "domain": "GraveGoods",
+      "range": "Burial",
+      "description": "Indicates that grave goods are associated with a specific burial chamber.",
+      "origin": "induced"
+    },
+    {
+      "name": "containsGraveGood",
+      "domain": "GravePit",
+      "range": "GraveGoods",
+      "description": "Indicates a grave good found within a grave pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "hasFill",
+      "domain": "GravePit",
+      "range": "ArchaeologicalFeature",
+      "description": "The material that fills the pit.",
+      "origin": "induced"
+    },
+    {
+      "name": "timeline",
+      "domain": "Object",
+      "range": "Timeline",
+      "description": "Timeline this feature/event is recorded on.",
+      "origin": "ohm"
+    },
+    {
+      "name": "hasFeature",
+      "domain": "Site",
+      "range": "ArchaeologicalFeature",
+      "description": "Links a funerary site to archaeological features found within it.",
+      "origin": "ohm"
+    },
+    {
+      "name": "predecessor",
+      "domain": "Succession",
+      "range": "Object",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "successor",
+      "domain": "Succession",
+      "range": "Object",
+      "description": "",
+      "origin": "ohm"
+    },
+    {
+      "name": "parentTimeline",
+      "domain": "Timeline",
+      "range": "Timeline",
+      "description": "",
+      "origin": "ohm"
+    }
+  ],
+  "events": [],
+  "aliases": [],
+  "warnings": [
+    "Alignment failed for classes batch 4/6 (100 items): 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+    "Alignment failed for datatype_properties batch 7/24 (100 items): 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+    "Alignment failed for datatype_properties batch 8/24 (100 items): 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+    "Alignment failed for object_properties batch 4/40 (100 items): 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+    "Alignment failed for object_properties batch 12/40 (100 items): 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+    "Alignment failed for object_properties batch 13/40 (100 items): 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+    "Alignment failed for object_properties batch 18/40 (100 items): 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+    "Alignment failed for object_properties batch 35/40 (100 items): 429 Client Error: Too Many Requests for url: https://openrouter.ai/api/v1/chat/completions",
+    "DatatypeProperty bonePresence refers to unknown domain class BoneRemains.",
+    "DatatypeProperty burnedBonePresence refers to unknown domain class BoneRemains.",
+    "DatatypeProperty braceletCrossSection refers to unknown domain class BraceletFragment.",
+    "DatatypeProperty braceletType refers to unknown domain class BraceletFragment.",
+    "DatatypeProperty beadMaterial refers to unknown domain class BronzeBead.",
+    "DatatypeProperty beadShape refers to unknown domain class BronzeBead.",
+    "DatatypeProperty braceletCrossSection refers to unknown domain class BronzeBracelet.",
+    "DatatypeProperty braceletMaterial refers to unknown domain class BronzeBracelet.",
+    "DatatypeProperty braceletType refers to unknown domain class BronzeBracelet.",
+    "DatatypeProperty pinShaftFragments refers to unknown domain class BronzePinShaft.",
+    "DatatypeProperty quantity refers to unknown domain class BronzePinShaftFragment.",
+    "DatatypeProperty bronzeRodMaterial refers to unknown domain class BronzeRodFragment.",
+    "DatatypeProperty bronzeSickleFragmentShape refers to unknown domain class BronzeSickleFragment.",
+    "DatatypeProperty bronzeTangFragment refers to unknown domain class BronzeTang.",
+    "DatatypeProperty inventoryItemCount refers to unknown domain class Burial Inventory.",
+    "DatatypeProperty inventoryItemType refers to unknown domain class Burial Inventory.",
+    "DatatypeProperty layer refers to unknown domain class BurialCulture.",
+    "DatatypeProperty numberOfCeramicFragments refers to unknown domain class BurialGoods.",
+    "DatatypeProperty numberOfSecondarilyBurnedCeramics refers to unknown domain class BurialGoods.",
+    "DatatypeProperty numberOfVessels refers to unknown domain class BurialGoods.",
+    "DatatypeProperty burialMoundPresence refers to unknown domain class BurialMound.",
+    "DatatypeProperty depth refers to unknown domain class BurialObject.",
+    "DatatypeProperty dimension refers to unknown domain class BurialObject.",
+    "DatatypeProperty layer refers to unknown domain class BurialObject.",
+    "DatatypeProperty orientation refers to unknown domain class BurialObject.",
+    "DatatypeProperty burialPeriodLabel refers to unknown domain class BurialPeriod.",
+    "DatatypeProperty ornamentDecoration refers to unknown domain class ButtonOrnament.",
+    "DatatypeProperty quantity refers to unknown domain class Ceramic Fragment.",
+    "DatatypeProperty artifactShape refers to unknown domain class CeramicArtifact.",
+    "DatatypeProperty ceramicArtifactQuantity refers to unknown domain class CeramicArtifact.",
+    "DatatypeProperty ceramicArtifactType refers to unknown domain class CeramicArtifact.",
+    "DatatypeProperty charcoalFragmentsDepth refers to unknown domain class CharcoalFragments.",
+    "DatatypeProperty chronologicalPeriodName refers to unknown domain class ChronologicalPeriod.",
+    "DatatypeProperty chronologicalPhase refers to unknown domain class ChronologicalPeriod.",
+    "DatatypeProperty chronologicalPhaseNumber refers to unknown domain class ChronologicalPhase.",
+    "DatatypeProperty humanRemainsCondition refers to unknown domain class CrematedHumanRemains.",
+    "DatatypeProperty humanRemainsQuantity refers to unknown domain class CrematedHumanRemains.",
+    "DatatypeProperty urnPart refers to unknown domain class CremationUrn.",
+    "DatatypeProperty inventoryNumber refers to unknown domain class FuneraryDeposit.",
+    "DatatypeProperty vessel_count refers to unknown domain class FuneraryDeposit.",
+    "DatatypeProperty graveInventoryIdentifier refers to unknown domain class FuneraryGraveGoods.",
+    "DatatypeProperty inventoryId refers to unknown domain class FuneraryGraveGoods.",
+    "DatatypeProperty inventoryType refers to unknown domain class FuneraryGraveGoods.",
+    "DatatypeProperty polepyType refers to unknown domain class FuneraryGraveGoods.",
+    "DatatypeProperty beadColor refers to unknown domain class GlassBead.",
+    "DatatypeProperty beadCondition refers to unknown domain class GlassBead.",
+    "DatatypeProperty beadType refers to unknown domain class GlassBead.",
+    "DatatypeProperty condition refers to unknown domain class GlassBead.",
+    "DatatypeProperty glassBeadColor refers to unknown domain class GlassBead.",
+    "DatatypeProperty quantity refers to unknown domain class GlassBead.",
+    "DatatypeProperty glassFragmentType refers to unknown domain class GlassFragment.",
+    "DatatypeProperty burnedMaterial refers to unknown domain class Grave Fill.",
+    "DatatypeProperty fillMaterial refers to unknown domain class Grave Fill.",
+    "DatatypeProperty graveFillColor refers to unknown domain class Grave Fill.",
+    "DatatypeProperty graveFillContents refers to unknown domain class Grave Fill.",
+    "DatatypeProperty graveFillDepth refers to unknown domain class Grave Fill.",
+    "DatatypeProperty graveFillMaterial refers to unknown domain class Grave Fill.",
+    "DatatypeProperty depth refers to unknown domain class Grave Pit.",
+    "DatatypeProperty dimensions refers to unknown domain class Grave Pit.",
+    "DatatypeProperty dimensionX refers to unknown domain class Grave Pit.",
+    "DatatypeProperty fillComposition refers to unknown domain class Grave Pit.",
+    "DatatypeProperty gravePitDepth refers to unknown domain class Grave Pit.",
+    "DatatypeProperty gravePitFillComposition refers to unknown domain class Grave Pit.",
+    "DatatypeProperty gravePitOrientation refers to unknown domain class Grave Pit.",
+    "DatatypeProperty gravePitProfileDepth refers to unknown domain class Grave Pit.",
+    "DatatypeProperty gravePitVerticalCrossSection refers to unknown domain class Grave Pit.",
+    "DatatypeProperty gravePitVerticalCrossSectionDepth refers to unknown domain class Grave Pit.",
+    "DatatypeProperty irregularCrossSection refers to unknown domain class Grave Pit.",
+    "DatatypeProperty length refers to unknown domain class Grave Pit.",
+    "DatatypeProperty orientation refers to unknown domain class Grave Pit.",
+    "DatatypeProperty ovalShape refers to unknown domain class Grave Pit.",
+    "DatatypeProperty width refers to unknown domain class Grave Pit.",
+    "DatatypeProperty graveChamberFillComposition refers to unknown domain class GraveChamberFill.",
+    "DatatypeProperty graveInventoryIdentifier refers to unknown domain class GraveFeature.",
+    "DatatypeProperty inventoryCategory refers to unknown domain class GraveFeature.",
+    "DatatypeProperty layer refers to unknown domain class GraveGood.",
+    "DatatypeProperty graveGoodsInventoryId refers to unknown domain class GraveGraveGoods.",
+    "DatatypeProperty graveGoodsTableReference refers to unknown domain class GraveGraveGoods.",
+    "DatatypeProperty sourceRef refers to unknown domain class GraveInventoryItem.",
+    "DatatypeProperty graveLiningThickness refers to unknown domain class GraveLining.",
+    "DatatypeProperty graveLiningType refers to unknown domain class GraveLining.",
+    "DatatypeProperty lining_material refers to unknown domain class GraveLining.",
+    "DatatypeProperty liningMaterial refers to unknown domain class GraveLining.",
+    "DatatypeProperty dimensions refers to unknown domain class GraveObject.",
+    "DatatypeProperty fillMaterial refers to unknown domain class GraveObject.",
+    "DatatypeProperty inventoryItem refers to unknown domain class GraveObject.",
+    "DatatypeProperty layer refers to unknown domain class GraveObject.",
+    "DatatypeProperty layer_description refers to unknown domain class GraveObject.",
+    "DatatypeProperty orientation refers to unknown domain class GraveObject.",
+    "DatatypeProperty thickness refers to unknown domain class GraveObject.",
+    "DatatypeProperty fill_composition refers to unknown domain class GravePitFill.",
+    "DatatypeProperty fillMaterial refers to unknown domain class GravePitFill.",
+    "DatatypeProperty gravePotteryFragmentCount refers to unknown domain class GravePotteryFragment.",
+    "DatatypeProperty graveStoneArrangement refers to unknown domain class GraveStoneSetting.",
+    "DatatypeProperty graveStoneSettingType refers to unknown domain class GraveStoneSetting.",
+    "DatatypeProperty stoneCount refers to unknown domain class GraveStoneSetting.",
+    "DatatypeProperty stoneSize refers to unknown domain class GraveStoneSetting.",
+    "DatatypeProperty graveTypeFeatures refers to unknown domain class GraveType.",
+    "DatatypeProperty boneCondition refers to unknown domain class HumanBone.",
+    "DatatypeProperty boneTreatment refers to unknown domain class HumanBone.",
+    "DatatypeProperty color refers to unknown domain class HumusLayer.",
+    "DatatypeProperty layerDepth refers to unknown domain class HumusLayer.",
+    "DatatypeProperty layerName refers to unknown domain class HumusLayer.",
+    "DatatypeProperty moundLayer refers to unknown domain class Mound.",
+    "DatatypeProperty pinHeadShape refers to unknown domain class PinHead.",
+    "DatatypeProperty pinShaftFragmentCount refers to unknown domain class PinShaftFragment.",
+    "DatatypeProperty pinShaftFragmentMaterial refers to unknown domain class PinShaftFragment.",
+    "DatatypeProperty dimensions refers to unknown domain class PitFeature.",
+    "DatatypeProperty thickness refers to unknown domain class PitFeature.",
+    "DatatypeProperty associatedVesselCount refers to unknown domain class Pottery Fragment.",
+    "DatatypeProperty potteryFragmentCount refers to unknown domain class Pottery Fragment.",
+    "DatatypeProperty depth refers to unknown domain class SacrificialPit.",
+    "DatatypeProperty dimensions refers to unknown domain class SacrificialPit.",
+    "DatatypeProperty fill_composition refers to unknown domain class SacrificialPit.",
+    "DatatypeProperty orientation refers to unknown domain class SacrificialPit.",
+    "DatatypeProperty graveFillDescription refers to unknown domain class SoilFill.",
+    "DatatypeProperty spiralMaterial refers to unknown domain class SpiralOrnament.",
+    "DatatypeProperty tumulusRadius refers to unknown domain class Tumulus.",
+    "DatatypeProperty vesselNumber refers to unknown domain class Urn | Bowl | Pot | Cup.",
+    "DatatypeProperty vesselType refers to unknown domain class Urn | Bowl | Pot | Cup.",
+    "DatatypeProperty weaponType refers to unknown domain class WeaponFragment.",
+    "ObjectProperty partOf refers to unknown domain class AnimalRemains.",
+    "ObjectProperty hasPeriod refers to unknown range class ChronologicalPeriod.",
+    "ObjectProperty isCulture refers to unknown range class string.",
+    "ObjectProperty associatedCulture refers to unknown range class BurialCulture.",
+    "ObjectProperty foundInLayer refers to unknown range class Layer.",
+    "ObjectProperty foundInLayer refers to unknown range class string.",
+    "ObjectProperty hasGeometry refers to unknown range class Geometry.",
+    "ObjectProperty hasGraveGood refers to unknown range class GraveGood.",
+    "ObjectProperty hasNetWeight refers to unknown range class NetWeight.",
+    "ObjectProperty hasStratigraphicContext refers to unknown range class Layer.",
+    "ObjectProperty hasSubstratum refers to unknown range class CalcareousSubstratum.",
+    "ObjectProperty isFeatureOf refers to unknown range class FunerarySite.",
+    "ObjectProperty isPartOfBurial refers to unknown range class BurialObject.",
+    "ObjectProperty isVotiveObject refers to unknown range class VotiveObject.",
+    "ObjectProperty partOfExcavation refers to unknown range class ArchaeologicalExcavation.",
+    "ObjectProperty hasMaterial refers to unknown range class Material.",
+    "ObjectProperty partOfGrave refers to unknown range class GraveObject.",
+    "ObjectProperty hasPhase refers to unknown range class string.",
+    "ObjectProperty isDatedTo refers to unknown range class ChronologicalPeriod.",
+    "ObjectProperty hasPhase refers to unknown range class Phase.",
+    "ObjectProperty isDatedTo refers to unknown range class ChronologicalPhase.",
+    "ObjectProperty hasChronologicalPeriod refers to unknown range class ChronologicalPeriod.",
+    "ObjectProperty hasTableReference refers to unknown range class string.",
+    "ObjectProperty locatedInGrid refers to unknown range class string.",
+    "ObjectProperty is_made_of refers to unknown range class Material.",
+    "ObjectProperty is_type_of refers to unknown range class ArtifactType.",
+    "ObjectProperty isMadeOf refers to unknown range class Material.",
+    "ObjectProperty hasFragment refers to unknown range class BraceletFragment.",
+    "ObjectProperty madeOf refers to unknown range class Material.",
+    "ObjectProperty isFragmentOf refers to unknown domain class BronzePinShaftFragment.",
+    "ObjectProperty partOf refers to unknown domain class BronzeRodFragment.",
+    "ObjectProperty partOf refers to unknown domain class BronzeTang.",
+    "ObjectProperty containsAccessory refers to unknown range class FuneraryAccessory.",
+    "ObjectProperty containsAnimalRemains refers to unknown range class AnimalRemains.",
+    "ObjectProperty containsCrematedHumanRemains refers to unknown range class CrematedHumanRemains.",
+    "ObjectProperty containsFragment refers to unknown range class BronzeObjectFragment.",
+    "ObjectProperty containsFragment refers to unknown range class FlintFragment.",
+    "ObjectProperty containsFuneraryAccessory refers to unknown range class FuneraryAccessory.",
+    "ObjectProperty containsGraveGood refers to unknown range class GraveGood.",
+    "ObjectProperty containsMillstone refers to unknown range class Millstone.",
+    "ObjectProperty containsObject refers to unknown range class OrnithomorphicRattle.",
+    "ObjectProperty containsPyreRemains refers to unknown range class FuneraryPyreRemains.",
+    "ObjectProperty containsRemains refers to unknown range class Thing.",
+    "ObjectProperty containsUrn refers to unknown range class CremationUrn.",
+    "ObjectProperty hasAccessory refers to unknown range class FuneraryAccessory.",
+    "ObjectProperty hasAnimalBone refers to unknown range class AnimalBone.",
+    "ObjectProperty hasBurialMound refers to unknown range class BurialMound.",
+    "ObjectProperty hasChronologicalPhase refers to unknown range class ChronologicalPhase.",
+    "ObjectProperty hasFuneraryAssemblage refers to unknown range class FuneraryAssemblage.",
+    "ObjectProperty hasFuneraryStructure refers to unknown range class FuneraryStructure.",
+    "ObjectProperty hasGraveFeature refers to unknown range class GraveFeature.",
+    "ObjectProperty hasGraveGoods refers to unknown range class FuneraryGraveGoods.",
+    "ObjectProperty hasGraveLining refers to unknown range class GraveLining.",
+    "ObjectProperty hasGravePit refers to unknown range class Grave Pit.",
+    "ObjectProperty hasGravePitOutline refers to unknown range class GravePitOutline.",
+    "ObjectProperty hasInventoryItem refers to unknown range class BronzeObjectFragment.",
+    "ObjectProperty hasMember refers to unknown range class FuneraryGraveGoods.",
+    "ObjectProperty hasPeriod refers to unknown range class HaB2Period.",
+    "ObjectProperty hasPotteryFragment refers to unknown range class Pottery Fragment.",
+    "ObjectProperty hasStoneCoping refers to unknown range class StoneCoping.",
+    "ObjectProperty hasTumulus refers to unknown range class Tumulus.",
+    "ObjectProperty hasWoodenConstruction refers to unknown range class WoodenConstruction.",
+    "ObjectProperty isPartofFunerarySite refers to unknown range class FunerarySite.",
+    "ObjectProperty partOfFunerarySite refers to unknown range class FunerarySite.",
+    "ObjectProperty partOfFuneraryStructure refers to unknown range class FuneraryStructure.",
+    "ObjectProperty containsPotteryFragment refers to unknown range class Pottery Fragment.",
+    "ObjectProperty partOfGravePit refers to unknown range class Grave Pit.",
+    "ObjectProperty containsGraveArtifacts refers to unknown range class GraveArtifacts.",
+    "ObjectProperty containsGraveInventoryItem refers to unknown range class GraveInventoryItem.",
+    "ObjectProperty containsGraveObject refers to unknown range class GraveObject.",
+    "ObjectProperty containsWoodConstruction refers to unknown range class WoodConstruction.",
+    "ObjectProperty hasGraveGoods refers to unknown range class GraveGraveGoods.",
+    "ObjectProperty hasWoodConstruction refers to unknown range class WoodConstruction.",
+    "ObjectProperty locatedUnder refers to unknown range class Layer.",
+    "ObjectProperty partOfBurial refers to unknown domain class BurialMound.",
+    "ObjectProperty containsGraveGoods refers to unknown domain class BurialObject.",
+    "ObjectProperty containsMaterial refers to unknown domain class BurialObject.",
+    "ObjectProperty containsMaterial refers to unknown range class Material.",
+    "ObjectProperty foundInContext refers to unknown domain class BurialObject.",
+    "ObjectProperty hasInventory refers to unknown domain class BurialObject.",
+    "ObjectProperty partOf refers to unknown domain class BurialObject.",
+    "ObjectProperty containsCrematedBones refers to unknown range class Thing.",
+    "ObjectProperty locatedIn refers to unknown domain class BurnedLayer.",
+    "ObjectProperty partOf refers to unknown domain class ButtonDisc.",
+    "ObjectProperty partOf refers to unknown domain class ButtonOrnament.",
+    "ObjectProperty partOf refers to unknown range class GraveObject.",
+    "ObjectProperty originatesFrom refers to unknown range class BrokenVessel.",
+    "ObjectProperty partOfVessel refers to unknown range class PotteryVesselFragment.",
+    "ObjectProperty partOfVessel refers to unknown range class Urn | Bowl | Pot | Cup.",
+    "ObjectProperty foundOn refers to unknown range class GraveBottom.",
+    "ObjectProperty isMadeOf refers to unknown range class string.",
+    "ObjectProperty isVesselType refers to unknown range class string.",
+    "ObjectProperty part_of_deposit refers to unknown range class FuneraryDeposit.",
+    "ObjectProperty placedOn refers to unknown range class WeavingWeight.",
+    "ObjectProperty vessel_condition refers to unknown range class string.",
+    "ObjectProperty vessel_type refers to unknown range class string.",
+    "ObjectProperty partOfBurial refers to unknown range class BurialObject.",
+    "ObjectProperty partOf refers to unknown domain class ClayDisc.",
+    "ObjectProperty is_part_of_burial refers to unknown domain class CrematedHumanRemains.",
+    "ObjectProperty isCrematedHumanRemainsIn refers to unknown domain class CrematedHumanRemains.",
+    "ObjectProperty isPartOfGraveFill refers to unknown domain class CrematedHumanRemains.",
+    "ObjectProperty isTypeOfCrematedHumanRemains refers to unknown domain class CrematedHumanRemains.",
+    "ObjectProperty isTypeOfCrematedHumanRemains refers to unknown range class CrematedHumanRemains.",
+    "ObjectProperty partOf refers to unknown domain class CrematedHumanRemains.",
+    "ObjectProperty partOfGrave refers to unknown domain class CrematedHumanRemains.",
+    "ObjectProperty containsBurialObject refers to unknown range class BurialObject.",
+    "ObjectProperty containsFuneraryPyreRemains refers to unknown range class FuneraryPyreRemains.",
+    "ObjectProperty containsRemains refers to unknown range class BurnedHumanRemains.",
+    "ObjectProperty hasBuriedIndividual refers to unknown range class Person.",
+    "ObjectProperty hasFuneraryAccessory refers to unknown range class FuneraryAccessory.",
+    "ObjectProperty hasPottery refers to unknown range class VasePottery.",
+    "ObjectProperty isCoveredBy refers to unknown range class Tumulus.",
+    "ObjectProperty containsHumanRemains refers to unknown domain class CremationUrn.",
+    "ObjectProperty containsVessel refers to unknown domain class CremationUrn.",
+    "ObjectProperty isPartofUrn refers to unknown domain class CremationUrn.",
+    "ObjectProperty isPartofUrn refers to unknown range class CremationUrn.",
+    "ObjectProperty isUrnIn refers to unknown domain class CremationUrn.",
+    "ObjectProperty partOf refers to unknown domain class CremationUrn.",
+    "ObjectProperty partOfGrave refers to unknown domain class CremationUrn.",
+    "ObjectProperty found_in_layer refers to unknown range class Layer.",
+    "ObjectProperty found_in refers to unknown domain class FlintFragment.",
+    "ObjectProperty partOf refers to unknown domain class Fragment.",
+    "ObjectProperty associatedWithVessel refers to unknown domain class FuneraryAccessory.",
+    "ObjectProperty isAssociatedWith refers to unknown domain class FuneraryAccessory.",
+    "ObjectProperty partOfBurial refers to unknown domain class FuneraryAccessory.",
+    "ObjectProperty partOfFuneraryRite refers to unknown domain class FuneraryDeposit.",
+    "ObjectProperty partOfFuneraryRite refers to unknown range class FuneraryRite.",
+    "ObjectProperty containsVessel refers to unknown domain class FuneraryGraveGoods.",
+    "ObjectProperty hasArtifact refers to unknown domain class FuneraryGraveGoods.",
+    "ObjectProperty isGraveGoodFor refers to unknown domain class FuneraryGraveGoods.",
+    "ObjectProperty isPartof refers to unknown domain class FuneraryGraveGoods.",
+    "ObjectProperty hasPart refers to unknown range class Thing.",
+    "ObjectProperty containsUrn refers to unknown domain class FunerarySite.",
+    "ObjectProperty hasFeature refers to unknown domain class FunerarySite.",
+    "ObjectProperty hasFuneraryObject refers to unknown domain class FunerarySite.",
+    "ObjectProperty hasPostHole refers to unknown domain class FuneraryStructure.",
+    "ObjectProperty partOfBurial refers to unknown domain class FuneraryStructure.",
+    "ObjectProperty accompaniedBy refers to unknown range class FuneraryAccessory.",
+    "ObjectProperty accompaniedBy refers to unknown range class FuneraryGraveGoods.",
+    "ObjectProperty hasFunction refers to unknown range class string.",
+    "ObjectProperty partOf refers to unknown range class FuneraryAssemblage.",
+    "ObjectProperty partOfFuneraryAssemblage refers to unknown range class FuneraryAssemblage.",
+    "ObjectProperty isPartofGrave refers to unknown domain class GlassBead.",
+    "ObjectProperty associatedFuneraryRite refers to unknown range class FuneraryRite.",
+    "ObjectProperty associatedWithPeriod refers to unknown range class BurialPeriod.",
+    "ObjectProperty contains refers to unknown range class BronzeObjectFragment.",
+    "ObjectProperty contains refers to unknown range class CrematedHumanRemains.",
+    "ObjectProperty contains refers to unknown range class GraveObject.",
+    "ObjectProperty contains_remains refers to unknown range class CrematedHumanRemains.",
+    "ObjectProperty containsAnimalBones refers to unknown range class AnimalBones.",
+    "ObjectProperty containsBeads refers to unknown range class GlassBead.",
+    "ObjectProperty containsBone refers to unknown range class HumanBone.",
+    "ObjectProperty containsBronzeRodFragment refers to unknown range class BronzeRodFragment.",
+    "ObjectProperty containsBurial refers to unknown range class CrematedHumanRemains.",
+    "ObjectProperty containsBurialGoods refers to unknown range class BurialGoods.",
+    "ObjectProperty containsBurnedBones refers to unknown range class BurnedBones.",
+    "ObjectProperty containsBurntHumanBones refers to unknown range class BurntHumanBones.",
+    "ObjectProperty containsBurntOffering refers to unknown range class BurntOffering.",
+    "ObjectProperty containsBurntRemains refers to unknown range class BurntRemains.",
+    "ObjectProperty containsCeramicFragment refers to unknown range class Ceramic Fragment.",
+    "ObjectProperty containsCeramicFragments refers to unknown range class CeramicFragments.",
+    "ObjectProperty containsCharcoalFragments refers to unknown range class CharcoalFragments.",
+    "ObjectProperty containsCharredMaterial refers to unknown range class CharredMaterial.",
+    "ObjectProperty containsClayRattle refers to unknown range class ClayRattle.",
+    "ObjectProperty containsCrematedRemains refers to unknown range class CrematedHumanRemains.",
+    "ObjectProperty containsFlintFragment refers to unknown range class FlintFragment.",
+    "ObjectProperty containsFragment refers to unknown range class BronzeRodFragment.",
+    "ObjectProperty containsFragment refers to unknown range class PinShaftFragment.",
+    "ObjectProperty containsFragment refers to unknown range class SkullBoneFragment.",
+    "ObjectProperty containsFuneralPyreRemains refers to unknown range class FuneralPyreRemains.",
+    "ObjectProperty containsGraveAnimalBone refers to unknown range class GraveAnimalBone.",
+    "ObjectProperty containsGraveFeature refers to unknown range class GraveFeature.",
+    "ObjectProperty containsGraveFill refers to unknown range class Grave Fill.",
+    "ObjectProperty containsGraveGoods refers to unknown range class FuneraryGraveGoods.",
+    "ObjectProperty containsGraveGoods refers to unknown range class GraveGraveGoods.",
+    "ObjectProperty containsGraveLining refers to unknown range class GraveLining.",
+    "ObjectProperty containsGravePit refers to unknown range class Grave Pit.",
+    "ObjectProperty containsGravePotteryFragment refers to unknown range class GravePotteryFragment.",
+    "ObjectProperty containsMeltedBronzeFragments refers to unknown range class MeltedBronzeFragments.",
+    "ObjectProperty containsObject refers to unknown range class BurialObject.",
+    "ObjectProperty containsPinShaft refers to unknown range class PinShaft.",
+    "ObjectProperty containsPinShaftFragment refers to unknown range class PinShaftFragment.",
+    "ObjectProperty containsPotteryVase refers to unknown range class PotteryVase.",
+    "ObjectProperty containsRemains refers to unknown range class CrematedHumanRemains.",
+    "ObjectProperty containsUrn refers to unknown range class Thing.",
+    "ObjectProperty containsVessel refers to unknown range class Urn | Bowl | Pot | Cup.",
+    "ObjectProperty culture refers to unknown range class BurialCulture.",
+    "ObjectProperty grave_outline_registered refers to unknown range class boolean.",
+    "ObjectProperty grave_type refers to unknown range class string.",
+    "ObjectProperty graveType refers to unknown range class Class.",
+    "ObjectProperty hasAssemblage refers to unknown range class FuneraryAssemblage.",
+    "ObjectProperty hasBead refers to unknown range class GlassBead.",
+    "ObjectProperty hasChronology refers to unknown range class ChronologicalPeriod.",
+    "ObjectProperty hasComponent refers to unknown range class BowlPot.",
+    "ObjectProperty hasComponent refers to unknown range class CupPot.",
+    "ObjectProperty hasComponent refers to unknown range class LootPot.",
+    "ObjectProperty hasComponent refers to unknown range class VasePot.",
+    "ObjectProperty hasCrematedHumanRemains refers to unknown range class CrematedHumanRemains.",
+    "ObjectProperty hasFlintFragment refers to unknown range class FlintFragment.",
+    "ObjectProperty hasGraveBoundary refers to unknown range class GraveBoundary.",
+    "ObjectProperty hasGraveConstruction refers to unknown range class GraveConstruction.",
+    "ObjectProperty hasGraveGood refers to unknown range class FuneraryGraveGoods.",
+    "ObjectProperty hasGraveHumanRemains refers to unknown range class GraveHumanRemains.",
+    "ObjectProperty hasGraveInventoryItem refers to unknown range class GraveInventoryItem.",
+    "ObjectProperty hasGraveStoneSetting refers to unknown range class GraveStoneSetting.",
+    "ObjectProperty hasGraveType refers to unknown range class GraveType.",
+    "ObjectProperty hasInventoryItem refers to unknown range class GraveInventoryItem.",
+    "ObjectProperty hasLining refers to unknown range class GraveLining.",
+    "ObjectProperty hasMember refers to unknown range class BurialObject.",
+    "ObjectProperty hasPart refers to unknown range class GraveGood.",
+    "ObjectProperty hasPeriod refers to unknown range class HaA1.",
+    "ObjectProperty hasRemains refers to unknown range class CrematedHumanRemains.",
+    "ObjectProperty hasStoneCasing refers to unknown range class StoneCasing.",
+    "ObjectProperty hasStoneLining refers to unknown range class StoneLining.",
+    "ObjectProperty hasStoneSetting refers to unknown range class GraveStoneSetting.",
+    "ObjectProperty hasWeavingWeight refers to unknown range class WeavingWeight.",
+    "ObjectProperty isBurialCulture refers to unknown range class BurialCulture.",
+    "ObjectProperty isBurialOf refers to unknown range class AnimalRemains.",
+    "ObjectProperty isBurialOf refers to unknown range class Person.",
+    "ObjectProperty isGraveOf refers to unknown range class Person.",
+    "ObjectProperty isGraveOf refers to unknown range class Thing.",
+    "ObjectProperty isLocatedIn refers to unknown range class BurialMound.",
+    "ObjectProperty isLocatedIn refers to unknown range class FunerarySite.",
+    "ObjectProperty isPartofBurialMound refers to unknown range class BurialMound.",
+    "ObjectProperty isPartofFuneraryStructure refers to unknown range class FuneraryStructure.",
+    "ObjectProperty isPartOfSite refers to unknown range class FunerarySite.",
+    "ObjectProperty isTypeOf refers to unknown range class GraveType.",
+    "ObjectProperty isTypeOf refers to unknown range class TumulusGrave.",
+    "ObjectProperty isTypeOfGrave refers to unknown range class string.",
+    "ObjectProperty locatedIn refers to unknown range class FunerarySite.",
+    "ObjectProperty partOfBurialCulture refers to unknown range class BurialCulture.",
+    "ObjectProperty partOfTumulus refers to unknown range class Tumulus.",
+    "ObjectProperty containsBurial refers to unknown domain class Grave Pit.",
+    "ObjectProperty containsCeramicFragment refers to unknown domain class Grave Pit.",
+    "ObjectProperty containsOffering refers to unknown domain class Grave Pit.",
+    "ObjectProperty containsStone refers to unknown domain class Grave Pit.",
+    "ObjectProperty hasGraveFill refers to unknown domain class Grave Pit.",
+    "ObjectProperty hasGraveFill refers to unknown range class Grave Fill.",
+    "ObjectProperty isFeatureOf refers to unknown domain class Grave Pit.",
+    "ObjectProperty containsButtonDisc refers to unknown range class ButtonDisc.",
+    "ObjectProperty graveArtifactType refers to unknown range class Thing.",
+    "ObjectProperty hasGraveStoneGrinder refers to unknown range class GraveStoneGrinder.",
+    "ObjectProperty containsCeramicVessel refers to unknown domain class GraveArtifacts.",
+    "ObjectProperty associatedWithGrave refers to unknown domain class GraveAssociatedObject.",
+    "ObjectProperty functionallyRelatedTo refers to unknown domain class GraveAssociatedObject.",
+    "ObjectProperty containsFuneraryVessel refers to unknown domain class GraveBottom.",
+    "ObjectProperty containsUrn refers to unknown domain class GraveBottom.",
+    "ObjectProperty partOf refers to unknown domain class GraveBoundary.",
+    "ObjectProperty containsBronzeFragment refers to unknown range class BronzeObjectFragment.",
+    "ObjectProperty hasGraveChamberFill refers to unknown range class GraveChamberFill.",
+    "ObjectProperty isLinedWith refers to unknown range class GraveLining.",
+    "ObjectProperty partOf refers to unknown domain class GraveChamberFill.",
+    "ObjectProperty partOfGraveChamber refers to unknown domain class GraveChamberFill.",
+    "ObjectProperty partOfGrave refers to unknown domain class GraveConstruction.",
+    "ObjectProperty isPlacedOn refers to unknown range class GraveLining.",
+    "ObjectProperty partOf refers to unknown range class BurialObject.",
+    "ObjectProperty associatedArtifact refers to unknown domain class GraveFeature.",
+    "ObjectProperty associatedGrave refers to unknown domain class GraveFeature.",
+    "ObjectProperty associatedWithGrave refers to unknown domain class GraveFeature.",
+    "ObjectProperty containsVessel refers to unknown domain class GraveFeature.",
+    "ObjectProperty partOfGrave refers to unknown domain class GraveFeature.",
+    "ObjectProperty contains refers to unknown range class BronzePinShaftFragment.",
+    "ObjectProperty contains refers to unknown range class GlassBead.",
+    "ObjectProperty containsBone refers to unknown range class AnimalBone.",
+    "ObjectProperty depositedIn refers to unknown domain class GraveGood.",
+    "ObjectProperty isMadeOf refers to unknown domain class GraveGood.",
+    "ObjectProperty isOffering refers to unknown domain class GraveGood.",
+    "ObjectProperty partOf refers to unknown domain class GraveGood.",
+    "ObjectProperty contains refers to unknown range class ClayDisc.",
+    "ObjectProperty contains refers to unknown range class Millstone.",
+    "ObjectProperty containsBalls refers to unknown range class CeramicBalls.",
+    "ObjectProperty containsBead refers to unknown range class GlassBead.",
+    "ObjectProperty containsBronzeObjectFragment refers to unknown range class BronzeObjectFragment.",
+    "ObjectProperty containsCasket refers to unknown range class Casket.",
+    "ObjectProperty containsCremationUrn refers to unknown range class CremationUrn.",
+    "ObjectProperty containsGlassBead refers to unknown range class GlassBead.",
+    "ObjectProperty containsGraveBowl refers to unknown range class GraveBowl.",
+    "ObjectProperty containsGravePot refers to unknown range class GravePot.",
+    "ObjectProperty containsGraveUrn refers to unknown range class GraveUrn.",
+    "ObjectProperty containsGraveVase refers to unknown range class GraveVase.",
+    "ObjectProperty containsHumanBone refers to unknown range class HumanBone.",
+    "ObjectProperty containsPinFragment refers to unknown range class PinFragment.",
+    "ObjectProperty containsPinHead refers to unknown range class PinHead.",
+    "ObjectProperty containsVessel refers to unknown range class CasketBox.",
+    "ObjectProperty containsVessel refers to unknown range class CasketLid.",
+    "ObjectProperty containsWeaponFragment refers to unknown range class WeaponFragment.",
+    "ObjectProperty hasBronzeObjectFragment refers to unknown range class BronzeObjectFragment.",
+    "ObjectProperty hasButtonOrnament refers to unknown range class ButtonOrnament.",
+    "ObjectProperty hasCeramicArtifact refers to unknown range class CeramicArtifact.",
+    "ObjectProperty hasClayRattle refers to unknown range class ClayRattle.",
+    "ObjectProperty hasGlassBead refers to unknown range class GlassBead.",
+    "ObjectProperty hasMember refers to unknown range class Fragment.",
+    "ObjectProperty hasPart refers to unknown range class BronzePinShaft.",
+    "ObjectProperty hasPart refers to unknown range class BronzeRodFragment.",
+    "ObjectProperty hasPart refers to unknown range class BronzeSickleFragment.",
+    "ObjectProperty hasPart refers to unknown range class BronzeWire.",
+    "ObjectProperty hasPinSpindleFragment refers to unknown range class PinSpindleFragment.",
+    "ObjectProperty hasQuartzCrystal refers to unknown range class QuartzCrystal.",
+    "ObjectProperty hasToy refers to unknown range class Toy.",
+    "ObjectProperty isGraveGoodsItem refers to unknown range class Thing.",
+    "ObjectProperty hasArrowhead refers to unknown domain class GraveGraveGoods.",
+    "ObjectProperty hasGrindingStone refers to unknown domain class GraveGraveGoods.",
+    "ObjectProperty partOf refers to unknown domain class GraveHumanRemains.",
+    "ObjectProperty hasGlassFragment refers to unknown range class GlassFragment.",
+    "ObjectProperty isUrn refers to unknown domain class GraveInventoryItem.",
+    "ObjectProperty isVessel refers to unknown domain class GraveInventoryItem.",
+    "ObjectProperty partOfGrave refers to unknown domain class GraveLining.",
+    "ObjectProperty associatedWith refers to unknown domain class GraveObject.",
+    "ObjectProperty associatedWith refers to unknown range class GraveObject.",
+    "ObjectProperty containsFuneraryVessel refers to unknown domain class GraveObject.",
+    "ObjectProperty containsGraveGood refers to unknown domain class GraveObject.",
+    "ObjectProperty containsOffering refers to unknown domain class GraveObject.",
+    "ObjectProperty containsPottery refers to unknown domain class GraveObject.",
+    "ObjectProperty covers refers to unknown domain class GraveObject.",
+    "ObjectProperty covers refers to unknown range class GraveObject.",
+    "ObjectProperty foundIn refers to unknown domain class GraveObject.",
+    "ObjectProperty foundInGrave refers to unknown domain class GraveObject.",
+    "ObjectProperty foundInGravePit refers to unknown domain class GraveObject.",
+    "ObjectProperty hasArtifact refers to unknown domain class GraveObject.",
+    "ObjectProperty hasCeramicFragment refers to unknown domain class GraveObject.",
+    "ObjectProperty hasFragment refers to unknown domain class GraveObject.",
+    "ObjectProperty hasInventoryItem refers to unknown domain class GraveObject.",
+    "ObjectProperty hasInventoryItem refers to unknown range class GraveObject.",
+    "ObjectProperty isAssociatedWith refers to unknown domain class GraveObject.",
+    "ObjectProperty isAssociatedWithGrave refers to unknown domain class GraveObject.",
+    "ObjectProperty isDestroyedBy refers to unknown domain class GraveObject.",
+    "ObjectProperty isFormOf refers to unknown domain class GraveObject.",
+    "ObjectProperty isFuneraryVessel refers to unknown domain class GraveObject.",
+    "ObjectProperty isGraveGood refers to unknown domain class GraveObject.",
+    "ObjectProperty isLocatedIn refers to unknown domain class GraveObject.",
+    "ObjectProperty isOffering refers to unknown domain class GraveObject.",
+    "ObjectProperty locatedAt refers to unknown domain class GraveObject.",
+    "ObjectProperty partOf refers to unknown domain class GraveObject.",
+    "ObjectProperty partOfBurial refers to unknown domain class GraveObject.",
+    "ObjectProperty partOfGrave refers to unknown domain class GraveObject.",
+    "ObjectProperty containsObject refers to unknown range class GraveObject.",
+    "ObjectProperty coveredBy refers to unknown range class Tumulus.",
+    "ObjectProperty deposit refers to unknown range class RitualDeposit.",
+    "ObjectProperty filledWith refers to unknown range class GravePitFill.",
+    "ObjectProperty gravePitGeometry refers to unknown range class Geometry.",
+    "ObjectProperty hasBottom refers to unknown range class GraveBottom.",
+    "ObjectProperty hasFill refers to unknown range class GravePitFill.",
+    "ObjectProperty hasFill refers to unknown range class Material.",
+    "ObjectProperty hasGravePitDepth refers to unknown range class string.",
+    "ObjectProperty hasGravePitDimensions refers to unknown range class string.",
+    "ObjectProperty hasGravePitFill refers to unknown range class GravePitFill.",
+    "ObjectProperty hasGravePitLayering refers to unknown range class string.",
+    "ObjectProperty hasMember refers to unknown range class CremationUrn.",
+    "ObjectProperty hasPaving refers to unknown range class StonePaving.",
+    "ObjectProperty hasPurpose refers to unknown range class RitualPit.",
+    "ObjectProperty isBurialObject refers to unknown range class BurialObject.",
+    "ObjectProperty isCoveredBy refers to unknown range class TumulusGrave.",
+    "ObjectProperty isPavedWith refers to unknown range class StonePaving.",
+    "ObjectProperty isGravePitFillIn refers to unknown domain class GravePitFill.",
+    "ObjectProperty partOfGravePit refers to unknown domain class GravePitFill.",
+    "ObjectProperty partOfGrave refers to unknown domain class GraveStoneSetting.",
+    "ObjectProperty culture refers to unknown domain class HallstattCulture.",
+    "ObjectProperty foundInGrave refers to unknown domain class HumanBone.",
+    "ObjectProperty has_human_remains_type refers to unknown range class string.",
+    "ObjectProperty humanRemainsType refers to unknown range class Thing.",
+    "ObjectProperty isOfType refers to unknown range class string.",
+    "ObjectProperty remains_type refers to unknown range class string.",
+    "ObjectProperty locatedIn refers to unknown domain class HumusLayer.",
+    "ObjectProperty usedAsLid refers to unknown domain class LidFragment.",
+    "ObjectProperty isPartOf refers to unknown domain class Millstone.",
+    "ObjectProperty partOf refers to unknown domain class Millstone.",
+    "ObjectProperty gazetteerLink refers to unknown range class Thing.",
+    "ObjectProperty inventory_reference refers to unknown range class string.",
+    "ObjectProperty wikidata refers to unknown range class Thing.",
+    "ObjectProperty isType refers to unknown domain class OrnithomorphicRattle.",
+    "ObjectProperty hasPart refers to unknown range class PinShaft.",
+    "ObjectProperty partOf refers to unknown domain class PinShaft.",
+    "ObjectProperty partOfGrave refers to unknown domain class PinShaft.",
+    "ObjectProperty hasPinShaftFragment refers to unknown domain class PinShaftFragment.",
+    "ObjectProperty isFragmentOf refers to unknown domain class PinShaftFragment.",
+    "ObjectProperty partOf refers to unknown domain class PinShaftFragment.",
+    "ObjectProperty filledWith refers to unknown range class Material.",
+    "ObjectProperty hasFillLayer refers to unknown range class FillLayer.",
+    "ObjectProperty hasInfill refers to unknown range class Infill.",
+    "ObjectProperty fillMaterial refers to unknown range class HumusLayer.",
+    "ObjectProperty foundWith refers to unknown domain class Pot | Cup.",
+    "ObjectProperty foundWith refers to unknown range class Pot | Cup.",
+    "ObjectProperty hasPotteryType refers to unknown range class string.",
+    "ObjectProperty isUrn refers to unknown range class boolean.",
+    "ObjectProperty foundInLayer refers to unknown range class HumusLayer.",
+    "ObjectProperty isBurnt refers to unknown range class boolean.",
+    "ObjectProperty contains_graphite_lump refers to unknown range class GraphiteLump.",
+    "ObjectProperty contains_stone_smoother refers to unknown range class StoneSmoother.",
+    "ObjectProperty containsFragment refers to unknown range class BraceletFragment.",
+    "ObjectProperty identifiedAs refers to unknown range class string.",
+    "ObjectProperty isDepositOf refers to unknown domain class RitualDeposit.",
+    "ObjectProperty has_inventory refers to unknown domain class SacrificialPit.",
+    "ObjectProperty partOfGrave refers to unknown domain class StoneCasing.",
+    "ObjectProperty hasFill refers to unknown range class FillMaterial.",
+    "ObjectProperty hasWheel refers to unknown domain class Toy.",
+    "ObjectProperty hasWheel refers to unknown range class Wheel.",
+    "ObjectProperty surrounds refers to unknown domain class Tumulus.",
+    "ObjectProperty containsRemains refers to unknown range class string.",
+    "ObjectProperty holdsRemains refers to unknown range class Thing.",
+    "ObjectProperty isPlacedOn refers to unknown range class StonePaving.",
+    "ObjectProperty coveredBy refers to unknown domain class VasePot.",
+    "ObjectProperty coveredBy refers to unknown range class BowlPot.",
+    "ObjectProperty surroundedBy refers to unknown domain class VasePot.",
+    "ObjectProperty surroundedBy refers to unknown range class CupPot.",
+    "ObjectProperty surroundedBy refers to unknown range class LootPot.",
+    "Reduced card: OHM baseline plus induced terms proposed independently in >= 10 chunks; one entry per property. Full proposal in schema_card.proposed.full.json. Not reviewed by a person: no schema_card.json yet."
+  ]
+}
