@@ -1,0 +1,257 @@
+{
+  "kind": "geocontext-story",
+  "version": 1,
+  "title": "A cemetery on a motorway route",
+  "subtitle": "Domasław 10/11/12 and Chrzanów 4: 1,548 Bronze Age features, read from a published catalogue",
+  "byline": "Open History Map",
+  "lang": "en",
+  "extends": "gcx.json",
+  "theme": {
+    "mode": "light",
+    "accent": "#b4532a",
+    "textWidth": "33rem"
+  },
+  "options": {
+    "camera": "fly",
+    "duration": 1600,
+    "trigger": 0.55
+  },
+  "blocks": [
+    {
+      "id": "cover",
+      "type": "cover",
+      "chapter": "Opening",
+      "kicker": "Lusatian Urnfield cemetery · Lower Silesia, Poland",
+      "title": "A cemetery on a motorway route",
+      "subtitle": "Domasław 10/11/12 and Chrzanów 4, ca. 1300/1250–400 BC",
+      "text": "About 20 km south-west of Wrocław, on a low glacial rise between two streams, a community of the Lusatian Urnfield Culture buried its dead for some eight centuries. They used **only cremation**.\n\nThis map shows the **1,548 Bronze Age features** of the source catalogue published in 2022 by the Institute of Archaeology and Ethnology of the Polish Academy of Sciences — 452 at Domasław, 1,096 at Chrzanów.",
+      "camera": {
+        "focus": {
+          "datasource": "obiekty",
+          "padding": 60
+        },
+        "transition": "jump"
+      },
+      "layers": {
+        "only": [
+          "Siatka arowa (schemat)",
+          "Obiekty"
+        ]
+      },
+      "background": "none"
+    },
+    {
+      "id": "rescue",
+      "chapter": "The excavation",
+      "kicker": "July 2006 – September 2008",
+      "title": "Dug ahead of the Wrocław Motorway Bypass",
+      "text": "The sites were chosen for rescue excavation because the **Kobierzyce** connection of the Wrocław Motorway Bypass crossed them. Teams of the IAE PAN — from Wrocław at Domasław, from Kraków at Chrzanów — worked there for two years, with about 30 archaeologists and 100–120 workers.\n\nAcross the whole Domasław area they explored 13,794 features, from the Neolithic to the Modern period. The urnfield cemetery alone covers about three hectares and more than 2,500 features.",
+      "camera": {
+        "focus": {
+          "datasource": "wsie",
+          "padding": 120
+        }
+      },
+      "layers": {
+        "only": [
+          "Wsie",
+          "Siatka arowa (schemat)",
+          "Obiekty"
+        ]
+      },
+      "background": "osm"
+    },
+    {
+      "id": "schematic",
+      "chapter": "Reading the map",
+      "kicker": "honest about position",
+      "title": "A plan drawn from the catalogue",
+      "text": "The three volumes contain no general plan: the authors announce it for a later volume. Each feature is located only by its **10 m grid square** (*ar*) and quarter.\n\nSo this is a **schematic plan**. Inside each block the squares keep their catalogue order; where the blocks sit, how they are oriented and how the five Chrzanów sections fit together are *not* surveyed. The map is a reading aid for the catalogue, not a survey.",
+      "camera": {
+        "focus": {
+          "datasource": "siatka",
+          "padding": 40
+        }
+      },
+      "layers": {
+        "only": [
+          "Siatka arowa (schemat)",
+          "Obiekty"
+        ]
+      },
+      "background": "none"
+    },
+    {
+      "id": "urns",
+      "chapter": "The rite",
+      "kicker": "popielnicowy · 744 graves",
+      "title": "Ashes in an urn",
+      "text": "Most graves are **urn cremations**: the burnt bones gathered into a vase or pot, often covered with a bowl and surrounded by smaller vessels — the *przystawki*.",
+      "layers": {
+        "only": [
+          "Siatka arowa (schemat)",
+          "Obiekty"
+        ],
+        "filter": {
+          "Obiekty": {
+            "property": "obrzadek",
+            "value": "popielnicowy"
+          }
+        }
+      }
+    },
+    {
+      "id": "nourn",
+      "kicker": "bezpopielnicowy · 314 graves",
+      "title": "Ashes without an urn",
+      "text": "In 314 graves the bones were laid directly in the pit, and another 104 combine both practices. The catalogue records each case in prose: where the bones lay, which vessel touched which.",
+      "layers": {
+        "filter": {
+          "Obiekty": {
+            "property": "obrzadek",
+            "in": [
+              "bezpopielnicowy",
+              "mixed"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "haa1",
+      "chapter": "Eight centuries",
+      "kicker": "BD – HaA1 · 212 features",
+      "title": "The early cemetery",
+      "text": "Features the catalogue dates to **Bronze Age D** and **Hallstatt A1**: the cemetery's earliest burials, from around 1300 BC.",
+      "layers": {
+        "filter": {
+          "Obiekty": {
+            "property": "faza",
+            "in": [
+              "BD",
+              "HaA1",
+              "HaA1/HaA2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "hab2",
+      "kicker": "HaB1/B2 – HaB2 · 582 features",
+      "title": "The busiest phase",
+      "text": "**Hallstatt B2** is by far the best represented phase: with the features dated HaB1/HaB2, more than a third of all those on the map.",
+      "layers": {
+        "filter": {
+          "Obiekty": {
+            "property": "faza",
+            "in": [
+              "HaB1/HaB2",
+              "HaB2"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "hab3",
+      "kicker": "HaB2/B3 – HaB3 · 413 features",
+      "title": "Towards the Iron Age",
+      "text": "Into **Hallstatt B3**, and beyond these volumes, the cemetery continues into the Early Iron Age, published separately.",
+      "layers": {
+        "filter": {
+          "Obiekty": {
+            "property": "faza",
+            "in": [
+              "HaB2/HaB3",
+              "HaB3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "g2835",
+      "chapter": "Two graves",
+      "kicker": "Obiekt 2835 · Domasław · BD, 14C 1397–1211 BC",
+      "title": "Four people, nine vessels",
+      "text": "A pit of 158 × 193 cm held nine vessels in a tight group; vase no. 4 served as the urn, a second urn lay beside it, and a compact mass of burnt bone lay against them to the north-east. The anthropologist identified an adult man, a child, another adult and an adolescent or young adult.",
+      "camera": {
+        "focus": {
+          "datasource": "obiekty",
+          "where": {
+            "obiekt": "2835"
+          },
+          "maxZoom": 19
+        }
+      },
+      "layers": {
+        "filter": {
+          "Obiekty": null
+        }
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "tablice/2.jpg",
+          "caption": "Plate 2: plan and section of feature 2835",
+          "credit": "IAE PAN, Tom II/III, CC BY-SA 3.0 PL",
+          "zoomable": true
+        },
+        {
+          "kind": "image",
+          "src": "tablice/3.jpg",
+          "caption": "Plate 3: its inventory",
+          "credit": "IAE PAN, Tom II/III, CC BY-SA 3.0 PL",
+          "zoomable": true
+        }
+      ]
+    },
+    {
+      "id": "gB10",
+      "kicker": "Obiekt B10 · Chrzanów · HaB2",
+      "title": "A chamber of wood",
+      "text": "A rectangular grave, 162 × 98 cm, with an inner chamber probably framed by a wooden box and closed by stones on the east. A large urn stood in the west; the smaller vessels were lined up east of it.",
+      "camera": {
+        "focus": {
+          "datasource": "obiekty",
+          "where": {
+            "obiekt": "B10"
+          },
+          "maxZoom": 19
+        }
+      },
+      "media": [
+        {
+          "kind": "image",
+          "src": "tablice/404.jpg",
+          "caption": "Plate 404: feature B10",
+          "credit": "IAE PAN, Tom II/III, CC BY-SA 3.0 PL",
+          "zoomable": true
+        }
+      ]
+    },
+    {
+      "id": "sources",
+      "chapter": "Sources",
+      "kicker": "open, so it can be republished",
+      "title": "A catalogue becomes a map",
+      "text": "Everything here is derived from Zarzycka-Anioła et al. 2022, *Cmentarzysko z epoki brązu w Domasławiu 10/11/12 i Chrzanowie 4*, DOI 10.23858/Wr/k/009, CC BY-SA 3.0 PL: the catalogue text (Tom I) and the plates (Tom II–III). The same licence applies to this repository.\n\nEach feature on the map opens its catalogue entry and its plate.",
+      "camera": {
+        "focus": {
+          "datasource": "obiekty",
+          "padding": 60
+        }
+      },
+      "layers": {
+        "only": [
+          "Siatka arowa (schemat)",
+          "Obiekty"
+        ],
+        "filter": {
+          "Obiekty": null
+        }
+      }
+    }
+  ]
+}

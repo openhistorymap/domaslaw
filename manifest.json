@@ -1,0 +1,38 @@
+{
+  "ontorag": "0.1",
+  "hub": {
+    "state": "created"
+  },
+  "dataset": {
+    "slug": "domaslaw",
+    "title": "Domasław 10/11/12 and Chrzanów 4 — Bronze Age cemetery catalogue (OntoRAG)",
+    "repo": "openhistorymap/domaslaw",
+    "base_iri": "https://www.openhistorymap.org/domaslaw/id/",
+    "openrouter_model": "google/gemini-2.5-flash-lite",
+    "openrouter_base_url": null,
+    "concurrency": 4,
+    "license": "CC-BY-SA-3.0-PL"
+  },
+  "baselines": [
+    "ohm"
+  ],
+  "content": {
+    "sources": "content/sources.json",
+    "chunks": "content/chunks.jsonl"
+  },
+  "ontology": {
+    "baseline_card": "ontology/schema_card.baseline.json",
+    "proposal": "ontology/proposal.json",
+    "alignment": "ontology/alignment.json",
+    "proposed_card": "ontology/schema_card.proposed.json",
+    "schema_card": "ontology/schema_card.json",
+    "schema_ttl": "ontology/schema.ttl",
+    "world": "ontology/world.ttl"
+  },
+  "endpoints": {},
+  "geocontext": {
+    "descriptor": "gcx.json",
+    "story": "story.json",
+    "map": "https://www.openhistorymap.org/geocontext-front/openhistorymap/domaslaw/map"
+  }
+}

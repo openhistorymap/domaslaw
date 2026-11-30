@@ -1,0 +1,12 @@
+This repository is licensed under the Creative Commons Attribution-ShareAlike 3.0 Poland licence
+(CC BY-SA 3.0 PL): https://creativecommons.org/licenses/by-sa/3.0/pl/legalcode
+
+It is an adaptation of:
+  Zarzycka-Anioła A., Anioła M., Dolata-Daszkiewicz I., Józefowska A., Nowaczyk K., Nowaczyk L. (2022).
+  Cmentarzysko z epoki brązu w Domasławiu 10/11/12 i Chrzanowie 4, pow. wrocławski, Tom I–III.
+  Wrocław: Instytut Archeologii i Etnologii Polskiej Akademii Nauk. DOI 10.23858/Wr/k/009.
+  Copyright: Instytut Archeologii i Etnologii PAN. Licensed CC BY-SA 3.0 PL.
+
+Changes: catalogue text parsed into structured records and one card per feature; plates rendered to
+images; features placed on a schematic excavation grid (not surveyed); a narration and a knowledge-graph
+dataset derived from the text. The scripts in scripts/ are released under the same licence.

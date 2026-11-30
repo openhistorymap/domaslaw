@@ -1,0 +1,193 @@
+{
+  "title": "Domasław 10/11/12 i Chrzanów 4 — cmentarzysko z epoki brązu (plan schematyczny)",
+  "description": "Schematic plan: features placed on the excavation's own 10 m grid (ar), anchored near the villages, north-up. Relative positions within each block follow the catalogue; absolute position, orientation and the arrangement of the Chrzanów sections are not surveyed. Source: Zarzycka-Anioła et al. 2022, DOI 10.23858/Wr/k/009, CC BY-SA 3.0 PL.",
+  "type": "2d",
+  "center": [
+    51.0043,
+    16.9402
+  ],
+  "minzoom": 10,
+  "startzoom": 16,
+  "maxzoom": 22,
+  "bbox": [
+    16.933,
+    50.9995,
+    16.9475,
+    51.009
+  ],
+  "background": "osm",
+  "backgrounds": [
+    {
+      "id": "osm",
+      "title": "OpenStreetMap",
+      "type": "raster-tiled",
+      "conf": {
+        "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+        "attribution": "© OpenStreetMap contributors"
+      }
+    },
+    {
+      "id": "none",
+      "title": "Brak (schemat)",
+      "type": "background-color",
+      "conf": {
+        "color": "#f4f1ea"
+      }
+    }
+  ],
+  "datasources": [
+    {
+      "name": "obiekty",
+      "type": "geojson+http+remote",
+      "conf": {
+        "source": "datasets/obiekty.geojson"
+      }
+    },
+    {
+      "name": "siatka",
+      "type": "geojson+http+remote",
+      "conf": {
+        "source": "datasets/siatka_arowa.geojson"
+      }
+    },
+    {
+      "name": "wsie",
+      "type": "geojson+http+remote",
+      "conf": {
+        "source": "datasets/wsie.geojson"
+      }
+    }
+  ],
+  "layers": [
+    {
+      "name": "Siatka arowa (schemat)",
+      "type": "features",
+      "datasource": "siatka",
+      "style": {
+        "style": "mapbox",
+        "mode": "polygon",
+        "options": {
+          "color": "#8e948f",
+          "weight": 1,
+          "fillColor": "#e9e4d8",
+          "fillOpacity": 0.5
+        },
+        "maplibre": [
+          {
+            "type": "fill",
+            "paint": {
+              "fill-color": "#e9e4d8",
+              "fill-opacity": 0.55
+            }
+          },
+          {
+            "type": "line",
+            "paint": {
+              "line-color": "#8e948f",
+              "line-width": 0.6
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Obiekty",
+      "type": "features",
+      "datasource": "obiekty",
+      "style": {
+        "style": "mapbox",
+        "mode": "marker",
+        "markerType": "circle",
+        "options": {
+          "radius": 4,
+          "fillColor": "#b4532a",
+          "color": "#000",
+          "weight": 1,
+          "opacity": 1,
+          "fillOpacity": 0.8
+        },
+        "maplibre": [
+          {
+            "type": "circle",
+            "paint": {
+              "circle-radius": [
+                "interpolate",
+                [
+                  "linear"
+                ],
+                [
+                  "zoom"
+                ],
+                14,
+                1.5,
+                17,
+                3.5,
+                20,
+                7
+              ],
+              "circle-color": [
+                "match",
+                [
+                  "get",
+                  "obrzadek"
+                ],
+                "popielnicowy",
+                "#b4532a",
+                "bezpopielnicowy",
+                "#2d5f8a",
+                "mixed",
+                "#7d5ba6",
+                "nieokreślony",
+                "#9a9a92",
+                "#5c5c5c"
+              ],
+              "circle-stroke-color": "#1c2321",
+              "circle-stroke-width": 0.4,
+              "circle-opacity": 0.9
+            }
+          }
+        ]
+      },
+      "detail": {
+        "title": "obiekt",
+        "media": [
+          {
+            "kind": "html",
+            "src": "obiekty/{obiekt}.html",
+            "label": "Katalog (Tom I)"
+          },
+          {
+            "kind": "image",
+            "src": "tablice/{tablica}.jpg",
+            "label": "Tablica (Tom II/III)"
+          },
+          {
+            "kind": "csv-row",
+            "src": "data/features.csv",
+            "key": "id",
+            "match": "{obiekt}",
+            "label": "Dane"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Wsie",
+      "type": "features",
+      "datasource": "wsie",
+      "style": {
+        "style": "mapbox",
+        "mode": "marker",
+        "markerType": "circle",
+        "options": {
+          "radius": 6,
+          "fillColor": "#1c2321",
+          "color": "#fff",
+          "weight": 2,
+          "opacity": 1,
+          "fillOpacity": 1
+        }
+      }
+    }
+  ]
+}

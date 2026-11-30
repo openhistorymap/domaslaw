@@ -1,0 +1,55 @@
+name: ontorag
+
+# Dispatched by the OntoRAG Hub to run one pipeline stage inside this dataset
+# repo, using the repo's own OPENROUTER_API_KEY secret (BYOK). The stage itself is
+# the engine's `ontorag run-stage` (one definition shared with the desktop app);
+# model, base URL and concurrency come from manifest.json. Artifacts are committed
+# back; manifest.json `hub.state` advances, and `extract` also writes the published
+# dataset files (dataset format 0.1) so the result can be served by ontorag-mcp.
+
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: "Pipeline stage to run"
+        required: true
+        default: propose
+        type: choice
+        options: [propose, extract]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ontorag-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ontorag
+        run: pip install --quiet "ontorag[pdf]>=0.1.13,<0.2"
+
+      - name: Run stage "${{ inputs.stage }}"
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: ontorag run-stage "${{ inputs.stage }}" --root .
+
+      - name: Commit artifacts
+        run: |
+          git config user.name "ontorag-hub[bot]"
+          git config user.email "ontorag-hub@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+          else
+            git commit -m "ontorag: ${{ inputs.stage }}"
+            git push
+          fi

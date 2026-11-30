@@ -1,0 +1,265 @@
+@prefix ohm:     <https://w3id.org/ohm#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix time:    <http://www.w3.org/2006/time#> .
+@prefix geo:     <http://www.opengis.net/ont/geosparql#> .
+@prefix sf:      <http://www.opengis.net/ont/sf#> .
+@prefix wd:      <http://www.wikidata.org/entity/> .
+@prefix gn:      <http://www.geonames.org/ontology#> .
+@prefix vann:    <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/ohm> a owl:Ontology ;
+    dcterms:title       "Open History Map Ontology"@en ;
+    dcterms:description "Class, property, and relation taxonomy for the Open History Map ecosystem."@en ;
+    dcterms:license     <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    owl:versionInfo     "0.1.0" ;
+    vann:preferredNamespacePrefix "ohm" ;
+    vann:preferredNamespaceUri    "https://w3id.org/ohm#" ;
+    rdfs:seeAlso        <http://www.wikidata.org/> ,
+                        <http://periodo.github.io/> ,
+                        <http://www.geonames.org/> ,
+                        <https://github.com/openhistorymap> .
+
+#####################################################################
+# Top-level abstract classes
+#####################################################################
+
+ohm:Object a owl:Class ;
+    rdfs:label   "Object"@en ;
+    rdfs:comment "Root class. Every OHM thing carries identity, time bounds, provenance, and a layer."@en ;
+    owl:equivalentClass [ a owl:Restriction ;
+                          owl:onProperty ohm:dateFromYear ;
+                          owl:cardinality "1"^^xsd:nonNegativeInteger ] .
+
+ohm:Feature a owl:Class ;
+    rdfs:subClassOf ohm:Object , geo:Feature , prov:Entity ;
+    rdfs:label   "Feature"@en ;
+    rdfs:comment "Durable spatial entity on the persistent timeline (PostGIS ohm_prod, month grain)."@en .
+
+ohm:Event a owl:Class ;
+    rdfs:subClassOf ohm:Object , prov:Activity ;
+    rdfs:label   "Event"@en ;
+    rdfs:comment "Short-lived occurrence on the ephemeral timeline (PostGIS ohm_eph, day grain)."@en .
+
+ohm:Relation a owl:Class ;
+    rdfs:subClassOf ohm:Object ;
+    rdfs:label   "Relation"@en ;
+    rdfs:comment "Typed grouping of features by role. A relation is itself a time-bounded object."@en .
+
+ohm:Timeline a owl:Class ;
+    rdfs:label   "Timeline"@en ;
+    rdfs:comment "First-class alt-history fork. Timelines form a tree via ohm:parentTimeline."@en .
+
+ohm:Period a owl:Class ;
+    rdfs:subClassOf time:TemporalEntity ;
+    rdfs:label   "Period"@en ;
+    rdfs:comment "Named historical period (PeriodO-bound, spatially scoped)."@en .
+
+#####################################################################
+# Feature subclasses (the persistent layers)
+#####################################################################
+
+ohm:Boundary a owl:Class ;
+    rdfs:subClassOf ohm:Feature ;
+    rdfs:label "Boundary"@en .
+ohm:PoliticalBoundary      a owl:Class ; rdfs:subClassOf ohm:Boundary .
+ohm:AdministrativeBoundary a owl:Class ; rdfs:subClassOf ohm:Boundary .
+ohm:LinguisticBoundary     a owl:Class ; rdfs:subClassOf ohm:Boundary .
+ohm:CulturalBoundary       a owl:Class ; rdfs:subClassOf ohm:Boundary .
+
+ohm:Culture a owl:Class ;
+    rdfs:subClassOf ohm:Feature ;
+    rdfs:label "Culture"@en ;
+    rdfs:comment "Areal extent of a polity, culture, or sphere of influence."@en .
+
+ohm:Place a owl:Class ;
+    rdfs:subClassOf ohm:Feature , gn:Feature ;
+    rdfs:label "Place"@en .
+ohm:City    a owl:Class ; rdfs:subClassOf ohm:Place ; owl:sameAs gn:P.PPLC .
+ohm:Town    a owl:Class ; rdfs:subClassOf ohm:Place .
+ohm:Village a owl:Class ; rdfs:subClassOf ohm:Place .
+ohm:Hamlet  a owl:Class ; rdfs:subClassOf ohm:Place .
+ohm:Site    a owl:Class ; rdfs:subClassOf ohm:Place ;
+    rdfs:comment "Archaeological / historical site, not necessarily a settlement."@en .
+
+ohm:Water        a owl:Class ; rdfs:subClassOf ohm:Feature ; rdfs:label "Water body"@en .
+ohm:Waterway     a owl:Class ; rdfs:subClassOf ohm:Feature ; rdfs:label "Waterway"@en .
+ohm:Landuse      a owl:Class ; rdfs:subClassOf ohm:Feature ; rdfs:label "Land use"@en .
+ohm:Building     a owl:Class ; rdfs:subClassOf ohm:Feature ; rdfs:label "Building"@en .
+ohm:Industrial   a owl:Class ; rdfs:subClassOf ohm:Feature ; rdfs:label "Industrial site"@en .
+ohm:Transportation a owl:Class ; rdfs:subClassOf ohm:Feature ; rdfs:label "Transportation"@en .
+
+# Synthetic label-point variants (generated at ingest)
+ohm:BoundaryLabel a owl:Class ;
+    rdfs:subClassOf ohm:Feature ;
+    rdfs:comment "Representative point synthesised at ingest from a Boundary geometry."@en .
+ohm:CultureLabel  a owl:Class ;
+    rdfs:subClassOf ohm:Feature ;
+    rdfs:comment "Representative point synthesised at ingest from a Culture polygon."@en .
+
+#####################################################################
+# Event subclasses
+#####################################################################
+
+ohm:Battle           a owl:Class ; rdfs:subClassOf ohm:Event .
+ohm:Movement         a owl:Class ; rdfs:subClassOf ohm:Event .
+ohm:PoliticalEvent   a owl:Class ; rdfs:subClassOf ohm:Event .
+ohm:NaturalEvent     a owl:Class ; rdfs:subClassOf ohm:Event .
+ohm:CulturalEvent    a owl:Class ; rdfs:subClassOf ohm:Event .
+ohm:EconomicEvent    a owl:Class ; rdfs:subClassOf ohm:Event .
+
+#####################################################################
+# Relation subclasses
+#####################################################################
+
+ohm:BoundaryRelation   a owl:Class ; rdfs:subClassOf ohm:Relation .
+ohm:MovementRelation   a owl:Class ; rdfs:subClassOf ohm:Relation .
+ohm:Succession         a owl:Class ; rdfs:subClassOf ohm:Relation .
+ohm:PartOfRelation     a owl:Class ; rdfs:subClassOf ohm:Relation .
+
+ohm:RelationMember a owl:Class ;
+    rdfs:label "Relation member"@en .
+
+#####################################################################
+# Datatype properties: temporal
+#####################################################################
+
+ohm:dateFrom a owl:DatatypeProperty ;
+    rdfs:domain ohm:Object ; rdfs:range xsd:dateTime .
+ohm:dateTo a owl:DatatypeProperty ;
+    rdfs:domain ohm:Object ; rdfs:range xsd:dateTime .
+
+ohm:dateFromYear a owl:DatatypeProperty ;
+    rdfs:domain ohm:Object ; rdfs:range xsd:double ;
+    rdfs:comment "Inclusive lower bound. Real-valued year; integer part = proleptic Gregorian year (negative = BCE)."@en .
+ohm:dateToYear a owl:DatatypeProperty ;
+    rdfs:domain ohm:Object ; rdfs:range xsd:double ;
+    rdfs:comment "Exclusive upper bound. May be omitted to mean 'still extant'."@en .
+
+ohm:dateFromMonth  a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+ohm:dateFromDay    a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+ohm:dateFromHour   a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+ohm:dateFromMinute a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+ohm:dateFromSecond a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+ohm:dateToMonth    a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+ohm:dateToDay      a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+ohm:dateToHour     a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+ohm:dateToMinute   a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+ohm:dateToSecond   a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:integer .
+
+#####################################################################
+# Datatype properties: identity & narrative
+#####################################################################
+
+ohm:name  a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:string ;
+    rdfs:subPropertyOf rdfs:label .
+ohm:note  a owl:DatatypeProperty ; rdfs:domain ohm:Object ; rdfs:range xsd:string .
+ohm:layer a owl:DatatypeProperty ; rdfs:domain ohm:Feature ; rdfs:range xsd:string ;
+    rdfs:comment "Partition key into the PostGIS ohm_prod schema."@en .
+ohm:adminLevel a owl:DatatypeProperty ;
+    rdfs:domain ohm:Feature ; rdfs:range xsd:integer ;
+    rdfs:comment "OSM-style hierarchical depth, 1 (highest) to 12 (lowest)."@en .
+
+#####################################################################
+# Object properties: identity & cross-reference
+#####################################################################
+
+ohm:wikidata a owl:ObjectProperty ;
+    rdfs:domain ohm:Object ; rdfs:range owl:Thing ;
+    owl:equivalentProperty owl:sameAs ;
+    rdfs:comment "Canonical Wikidata cross-reference. De-facto identity key when present."@en .
+
+ohm:gazetteerLink a owl:ObjectProperty ;
+    rdfs:domain ohm:Object ; rdfs:range owl:Thing ;
+    rdfs:comment "External gazetteer reference (Geonames, Pleiades, etc.)."@en .
+
+#####################################################################
+# Provenance
+#####################################################################
+
+ohm:source a owl:DatatypeProperty ;
+    rdfs:domain ohm:Object ; rdfs:range xsd:string ;
+    rdfs:subPropertyOf dcterms:source .
+ohm:sourceType a owl:DatatypeProperty ;
+    rdfs:domain ohm:Object ; rdfs:range ohm:SourceType .
+ohm:sourceRef a owl:DatatypeProperty ;
+    rdfs:domain ohm:Object ; rdfs:range xsd:string .
+ohm:reliability a owl:DatatypeProperty ;
+    rdfs:domain ohm:Object ; rdfs:range ohm:Reliability .
+ohm:author a owl:DatatypeProperty ;
+    rdfs:domain ohm:Object ; rdfs:range xsd:string ;
+    rdfs:subPropertyOf dcterms:creator .
+
+ohm:Reliability a rdfs:Datatype ;
+    owl:equivalentClass [ a rdfs:Datatype ;
+                          owl:onDatatype xsd:string ;
+                          owl:oneOf ("high" "medium" "low") ] .
+
+ohm:SourceType a rdfs:Datatype ;
+    owl:equivalentClass [ a rdfs:Datatype ;
+                          owl:onDatatype xsd:string ;
+                          owl:oneOf ("primary" "secondary" "oral" "derived") ] .
+
+#####################################################################
+# Timelines
+#####################################################################
+
+ohm:timeline a owl:ObjectProperty ;
+    rdfs:domain ohm:Object ; rdfs:range ohm:Timeline ;
+    rdfs:comment "Timeline this feature/event is recorded on."@en .
+
+ohm:parentTimeline a owl:ObjectProperty ;
+    rdfs:domain ohm:Timeline ; rdfs:range ohm:Timeline .
+
+ohm:timelineMode a owl:DatatypeProperty ;
+    rdfs:domain ohm:Timeline ; rdfs:range ohm:TimelineMode .
+
+ohm:TimelineMode a rdfs:Datatype ;
+    owl:equivalentClass [ a rdfs:Datatype ;
+                          owl:onDatatype xsd:string ;
+                          owl:oneOf ("overlay" "replace") ] .
+
+ohm:divergencePoint a owl:DatatypeProperty ;
+    rdfs:domain ohm:Timeline ; rdfs:range xsd:double ;
+    rdfs:comment "Year (in ohm:dateFromYear units) at which the timeline diverges from its parent."@en .
+
+#####################################################################
+# Relations
+#####################################################################
+
+ohm:hasMember a owl:ObjectProperty ;
+    rdfs:domain ohm:Relation ; rdfs:range ohm:RelationMember .
+
+ohm:role a owl:DatatypeProperty ;
+    rdfs:domain ohm:RelationMember ; rdfs:range xsd:string .
+
+ohm:memberOf a owl:ObjectProperty ;
+    rdfs:domain ohm:RelationMember ; rdfs:range ohm:Object ;
+    owl:inverseOf ohm:hasMember .
+
+# Convenience predicates derived from the named relation roles
+ohm:adminCentre a owl:ObjectProperty ;
+    rdfs:domain ohm:BoundaryRelation ; rdfs:range ohm:Place ;
+    rdfs:comment "The single place that anchors a boundary relation."@en .
+ohm:innerBoundary a owl:ObjectProperty ;
+    rdfs:domain ohm:BoundaryRelation ; rdfs:range ohm:PoliticalBoundary .
+ohm:predecessor a owl:ObjectProperty ;
+    rdfs:domain ohm:Succession ; rdfs:range ohm:Object .
+ohm:successor   a owl:ObjectProperty ;
+    rdfs:domain ohm:Succession ; rdfs:range ohm:Object .
+ohm:partOf a owl:ObjectProperty ;
+    rdfs:domain ohm:Object ; rdfs:range ohm:Object ;
+    a owl:TransitiveProperty .
+
+#####################################################################
+# Geometry (delegated to GeoSPARQL)
+#####################################################################
+
+ohm:hasGeometry a owl:ObjectProperty ;
+    rdfs:subPropertyOf geo:hasGeometry ;
+    rdfs:domain ohm:Feature ; rdfs:range geo:Geometry .

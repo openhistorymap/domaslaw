@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Domasław 10/11/12 and Chrzanów 4 — a Bronze Age cemetery as an open archive"
+message: "If you use this archive, cite the source publication and this repository."
+license: CC-BY-SA-3.0
+repository-code: "https://github.com/openhistorymap/domaslaw"
+authors:
+  - name: "Open History Map"
+references:
+  - type: book
+    title: "Cmentarzysko z epoki brązu w Domasławiu 10/11/12 i Chrzanowie 4, pow. wrocławski"
+    authors:
+      - {family-names: Zarzycka-Anioła, given-names: Agnieszka}
+      - {family-names: Anioła, given-names: Marek}
+      - {family-names: Dolata-Daszkiewicz, given-names: Izabella}
+      - {family-names: Józefowska, given-names: Anna}
+      - {family-names: Nowaczyk, given-names: Krzysztof}
+      - {family-names: Nowaczyk, given-names: Lubomiła}
+    year: 2022
+    publisher: {name: "Instytut Archeologii i Etnologii PAN"}
+    doi: "10.23858/Wr/k/009"

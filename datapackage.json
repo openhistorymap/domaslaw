@@ -1,0 +1,102 @@
+{
+  "name": "domaslaw-chrzanow-bronze-age-cemetery",
+  "title": "Domasław 10/11/12 and Chrzanów 4: Bronze Age cemetery catalogue",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-3.0-PL",
+      "path": "https://creativecommons.org/licenses/by-sa/3.0/pl/",
+      "title": "Creative Commons Attribution-ShareAlike 3.0 Poland"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Zarzycka-Anioła A., Anioła M., Dolata-Daszkiewicz I., Józefowska A., Nowaczyk K., Nowaczyk L. 2022. Cmentarzysko z epoki brązu w Domasławiu 10/11/12 i Chrzanowie 4, pow. wrocławski, Tom I–III. Wrocław: IAE PAN.",
+      "path": "https://doi.org/10.23858/Wr/k/009"
+    }
+  ],
+  "resources": [
+    {
+      "name": "features",
+      "path": "data/features.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "site",
+            "type": "string"
+          },
+          {
+            "name": "grid",
+            "type": "string"
+          },
+          {
+            "name": "plates",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          },
+          {
+            "name": "is_grave",
+            "type": "boolean"
+          },
+          {
+            "name": "rite",
+            "type": "string"
+          },
+          {
+            "name": "depth_m_asl",
+            "type": "number"
+          },
+          {
+            "name": "size_cm",
+            "type": "string"
+          },
+          {
+            "name": "inventory",
+            "type": "string"
+          },
+          {
+            "name": "deceased",
+            "type": "string"
+          },
+          {
+            "name": "chronology",
+            "type": "string"
+          },
+          {
+            "name": "c14",
+            "type": "string"
+          },
+          {
+            "name": "description",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    },
+    {
+      "name": "obiekty",
+      "path": "datasets/obiekty.geojson",
+      "format": "geojson",
+      "description": "Schematic positions (excavation grid, not surveyed)."
+    },
+    {
+      "name": "siatka_arowa",
+      "path": "datasets/siatka_arowa.geojson",
+      "format": "geojson",
+      "description": "Schematic 10 m grid squares that contain features."
+    },
+    {
+      "name": "wsie",
+      "path": "datasets/wsie.geojson",
+      "format": "geojson"
+    }
+  ]
+}
